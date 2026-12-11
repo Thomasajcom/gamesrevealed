@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "ingest": "node scripts/ingest-youtube.mjs"
+    "ingest": "node --env-file-if-exists=.env scripts/ingest-youtube.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.1",

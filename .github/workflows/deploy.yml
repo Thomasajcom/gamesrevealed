@@ -32,8 +32,18 @@ jobs:
 
       - run: npm ci
 
-      - name: Pull new trailers from official channels
+      # View counts change every hour, so they live in the Actions cache, not in git.
+      - name: Restore view counts from the last run
+        uses: actions/cache@v4
+        with:
+          path: data/views.json
+          key: views-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: views-
+
+      - name: Pull new trailers and view counts from official channels
         run: npm run ingest
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       - name: Save new trailers to the repo
         run: |

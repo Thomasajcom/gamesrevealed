@@ -9,7 +9,7 @@ Lives at **thomasaj.com/gamesrevealed** until it moves to gamesrevealed.com.
 
 ```bash
 npm install
-npm run ingest   # pull new trailers from the official channels into data/trailers.json
+npm run ingest   # pull new trailers into data/trailers.json and view counts into data/views.json
 npm run dev      # http://localhost:4321/gamesrevealed/
 npm run build    # static site in dist/
 ```
@@ -23,6 +23,8 @@ npm run build    # static site in dist/
 | `data/events.json` | Showcase events. Trailers join an event by title (`titleMatch`) or by going up on the show's channel within 24 hours. |
 | `data/games.json` | Games and per-platform release dates. **Sample data for now**; IGDB fills this later. |
 | `scripts/ingest-youtube.mjs` | Reads each channel's free RSS feed, keeps trailers, merges copies of the same trailer. |
+| `scripts/views.mjs` | Records hourly view counts in `data/views.json` for Trending and each event's "Biggest reveals". Not in git: the workflow keeps it in the Actions cache. |
+| `src/lib/views.ts` | Turns the counts into rankings: views gained in 24 hours (Trending), total views (Biggest reveals). |
 | `src/lib/` | Types (Game → Trailer → Copy), data helpers (best copy, event matching, calendar), formatting, base-path links. |
 | `src/pages/` | Home, reveals feed, events and event pages, calendar, game pages, trailer pages, about. |
 | `.github/workflows/deploy.yml` | Hourly: ingest, commit new trailers, build, publish to GitHub Pages. |
@@ -32,6 +34,8 @@ npm run build    # static site in dist/
 **Base path:** all internal links go through `href()` in `src/lib/url.ts`. To move to the own domain, change `site` and remove `base` in `astro.config.mjs`.
 
 **Search engines:** blocked until launch (`noindex` in `src/lib/site.ts`).
+
+**Trending needs a YouTube Data API key.** The channel feeds carry view counts, but only for each channel's 15 newest uploads, so trailers on busy channels drop out within hours. With `YOUTUBE_API_KEY` set (a GitHub Actions secret, and `.env` locally), the ingest asks the API about every upload from the last 60 days. The live site shows Trending and Biggest reveals only with those complete numbers; `npm run dev` shows the partial feed numbers too, marked as a preview.
 
 ## Not built yet
 

@@ -1,11 +1,13 @@
 ---
 import EventHero from '../components/EventHero.astro';
+import RankedList from '../components/RankedList.astro';
 import ReleaseRow from '../components/ReleaseRow.astro';
 import TrailerCard from '../components/TrailerCard.astro';
 import Base from '../layouts/Base.astro';
 import { calendarEntries, eventStatus, events, trailers } from '../lib/data';
 import { SITE } from '../lib/site';
 import { href } from '../lib/url';
+import { formatViews, showViews, trending } from '../lib/views';
 
 const RECENT = 14 * 864e5;
 // Spotlight a live event, else one that ended in the last two weeks, else the next one.
@@ -16,6 +18,7 @@ const spotlight =
 // A featured card with two stacked beside it, then rows of three.
 const latest = trailers.slice(0, 9);
 const comingUp = calendarEntries().slice(0, 5);
+const hot = showViews ? trending(trailers, 5) : [];
 ---
 
 <Base>
@@ -25,6 +28,20 @@ const comingUp = calendarEntries().slice(0, 5);
   </section>
 
   {spotlight && <EventHero event={spotlight} link heading="h2" />}
+
+  {
+    hot.length >= 3 && (
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>Trending</h2>
+            <p class="section-sub">The most watched official trailers in the last 24 hours</p>
+          </div>
+        </div>
+        <RankedList items={hot} stat={(n) => `+${formatViews(n)} views in 24h`} />
+      </section>
+    )
+  }
 
   <section>
     <div class="section-head">

@@ -2,10 +2,12 @@
 import EventHero from '../../components/EventHero.astro';
 import Filters from '../../components/Filters.astro';
 import LiteYouTube from '../../components/LiteYouTube.astro';
+import RankedList from '../../components/RankedList.astro';
 import TrailerCard from '../../components/TrailerCard.astro';
 import Base from '../../layouts/Base.astro';
 import { eventStatus, events, genreOptions, trailerGenres, trailerPlatforms, trailersForEvent } from '../../lib/data';
 import type { ShowEvent } from '../../lib/types';
+import { formatViews, mostWatched, showViews } from '../../lib/views';
 
 export function getStaticPaths() {
   return events.map((event) => ({ params: { slug: event.slug }, props: { event } }));
@@ -17,6 +19,7 @@ interface Props {
 const { event } = Astro.props;
 const status = eventStatus(event);
 const list = trailersForEvent(event);
+const top = status !== 'upcoming' && showViews ? mostWatched(list, 5) : [];
 ---
 
 <Base title={event.name} description={`Every official trailer from ${event.name}, in the order they were shown.`}>
@@ -49,6 +52,20 @@ const list = trailersForEvent(event);
     status === 'live' && event.liveId && (
       <section class="player">
         <LiteYouTube id={event.liveId} title={`${event.name} livestream`} eager />
+      </section>
+    )
+  }
+
+  {
+    top.length >= 3 && (
+      <section>
+        <div class="section-head">
+          <div>
+            <h2>Biggest reveals</h2>
+            <p class="section-sub">The show's most watched trailers so far, counting every official upload</p>
+          </div>
+        </div>
+        <RankedList items={top} stat={(n) => `${formatViews(n)} views`} />
       </section>
     )
   }

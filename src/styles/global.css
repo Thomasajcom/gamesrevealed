@@ -844,6 +844,126 @@ a.hero-banner:hover .button {
   font-weight: 600;
 }
 
+/* ---- Ranked lists (Trending, Biggest reveals) ---- */
+
+.section-sub {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+}
+
+.dev-note {
+  border: 1px dashed var(--accent);
+  margin-bottom: 1rem;
+}
+
+.ranked {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ranked-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ranked-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px -16px rgb(17 18 22 / 0.35);
+}
+
+.ranked-thumb {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #1a1b20;
+  overflow: hidden;
+}
+
+.ranked-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.ranked-item:hover .ranked-thumb img {
+  transform: scale(1.04);
+}
+
+.ranked-text {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.85rem 0.95rem 1rem;
+}
+
+.ranked-num {
+  flex: none;
+  min-width: 1.1ch;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 2.6rem;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.ranked-name {
+  display: block;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.12rem;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.ranked-label {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.ranked-stat {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 960px) {
+  .ranked {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+  .ranked-item {
+    flex-direction: row;
+    align-items: center;
+  }
+  .ranked-thumb {
+    flex: none;
+    width: 38%;
+    max-width: 200px;
+  }
+  .ranked-text {
+    padding: 0.7rem 0.9rem;
+  }
+}
+
 /* ---- Smaller screens ---- */
 
 @media (max-width: 960px) {

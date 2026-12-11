@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { channels } from '../lib/data';
 import { SITE } from '../lib/site';
+import { showViews } from '../lib/views';
 ---
 
 <Base title="About" description={`How ${SITE.name} works: official trailers only, for PC and console games.`}>
@@ -27,6 +28,21 @@ import { SITE } from '../lib/site';
       <h2>Which games</h2>
       <p>Games coming to PS5, Xbox Series X|S, Nintendo Switch 2 or PC. Mobile-only games are not included.</p>
     </section>
+
+    {
+      showViews && (
+        <section>
+          <h2>Trending</h2>
+          <p>
+            Trending ranks trailers by how many views they gained on YouTube in the last 24 hours, adding up every
+            official upload of the same trailer. On event pages, "Biggest reveals" ranks the show's trailers by their
+            total views. View counts come from YouTube and refresh every hour; see the{' '}
+            <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the{' '}
+            <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+          </p>
+        </section>
+      )
+    }
 
     <section>
       <h2>Where the trailers come from</h2>

@@ -6,8 +6,11 @@
 // title from another channel, within a few days) is added as an extra copy
 // instead of a new trailer. Everything new is flagged needsReview until it
 // is matched to a game.
+//
+// It also records each upload's view count for Trending (see views.mjs).
 
 import { readFile, writeFile } from 'node:fs/promises';
+import { updateViews } from './views.mjs';
 
 const CHANNELS_FILE = new URL('../data/channels.json', import.meta.url);
 const TRAILERS_FILE = new URL('../data/trailers.json', import.meta.url);
@@ -37,6 +40,7 @@ function parseFeed(xml) {
     youtubeId: pick(e, 'yt:videoId'),
     title: pick(e, 'title'),
     publishedAt: pick(e, 'published'),
+    views: Number(e.match(/<media:statistics views="(\d+)"/)?.[1] ?? NaN),
   }));
 }
 
@@ -141,6 +145,12 @@ async function main() {
   trailers.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
   await writeFile(TRAILERS_FILE, JSON.stringify(trailers, null, 2) + '\n');
   console.log(`Checked ${channels.length} channels: ${added} new trailers, ${copies} extra copies, ${trailers.length} total.`);
+
+  const feedViews = new Map();
+  for (const [, videos] of feeds) {
+    for (const v of videos) if (known.has(v.youtubeId) && Number.isFinite(v.views)) feedViews.set(v.youtubeId, v.views);
+  }
+  await updateViews(trailers, feedViews);
 }
 
 main();

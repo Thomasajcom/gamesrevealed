@@ -1,0 +1,49 @@
+---
+// A numbered top list of trailers (Trending, Biggest reveals). Each links to
+// the trailer's page, with a short stat line such as "+1.2M views in 24h".
+import { anyCopy, bestCopy, titleParts } from '../lib/data';
+import { viewsComplete, type Ranked } from '../lib/views';
+import { href } from '../lib/url';
+import { thumbnail, thumbnailFallback } from '../lib/youtube';
+
+interface Props {
+  items: Ranked[];
+  stat: (views: number) => string;
+}
+const { items, stat } = Astro.props;
+---
+
+{
+  !viewsComplete && (
+    <p class="note dev-note">
+      Dev preview: partial counts from the channel feeds. The live site shows this list only with a YouTube API key.
+    </p>
+  )
+}
+<ol class="ranked">
+  {
+    items.map(({ trailer, views }, i) => {
+      const id = (bestCopy(trailer) ?? anyCopy(trailer)).youtubeId;
+      const { name, label } = titleParts(trailer);
+      return (
+        <li>
+          <a class="ranked-item" href={href(`trailers/${trailer.id}`)}>
+            <span class="ranked-thumb">
+              <img src={thumbnail(id)} onerror={thumbnailFallback(id)} alt="" loading="lazy" decoding="async" />
+            </span>
+            <span class="ranked-text">
+              <span class="ranked-num" aria-hidden="true">
+                {i + 1}
+              </span>
+              <span>
+                <span class="ranked-name">{name}</span>
+                <span class="ranked-label">{label}</span>
+                <span class="ranked-stat">{stat(views)}</span>
+              </span>
+            </span>
+          </a>
+        </li>
+      );
+    })
+  }
+</ol>
