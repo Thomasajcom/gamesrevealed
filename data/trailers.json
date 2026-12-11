@@ -1,5 +1,24 @@
 [
   {
+    "id": "GpwsYZO64JU",
+    "title": "Resident Evil Veronica - 2nd Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-11T11:45:29+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "GpwsYZO64JU",
+        "channelId": "playstation",
+        "title": "Resident Evil Veronica - 2nd Trailer | PS5 Games",
+        "publishedAt": "2026-12-11T11:45:29+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "mzuLJehhojg",
     "title": "Resident Evil Requiem: Echoes of Spencer - Reveal Trailer | PS5 Games",
     "type": "reveal",
