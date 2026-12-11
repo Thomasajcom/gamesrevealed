@@ -352,6 +352,7 @@ section {
 }
 
 [data-hide-platform],
+[data-hide-genre],
 [data-hide-type] {
   display: none !important;
 }

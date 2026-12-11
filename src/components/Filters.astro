@@ -1,0 +1,40 @@
+---
+// The filter bars used on the reveals, event and calendar pages.
+// Each bar only appears when there is something for it to filter, so a page
+// whose trailers aren't matched to games yet shows no platform or genre bar.
+import { PLATFORM_LABEL, PLATFORMS } from '../lib/format';
+import FilterBar from './FilterBar.astro';
+
+interface Option {
+  value: string;
+  label: string;
+}
+interface Props {
+  /** Show "My platforms" (shared by every page through the browser's storage). */
+  platforms: boolean;
+  /** Genre options; the bar appears when there are at least two. */
+  genres: Option[];
+  /** Kinds of trailer for a single-choice "Show" bar. */
+  types?: Option[];
+}
+const { platforms, genres, types } = Astro.props;
+const showGenres = genres.length > 1;
+---
+
+{
+  (platforms || showGenres || types) && (
+    <div class="filters">
+      {platforms && (
+        <FilterBar
+          name="platform"
+          mode="exclude"
+          label="My platforms"
+          storage="gr:platforms"
+          options={PLATFORMS.map((p) => ({ value: p, label: PLATFORM_LABEL[p] }))}
+        />
+      )}
+      {showGenres && <FilterBar name="genre" mode="include" label="Genres" options={genres} />}
+      {types && <FilterBar name="type" mode="single" label="Show" options={types} />}
+    </div>
+  )
+}

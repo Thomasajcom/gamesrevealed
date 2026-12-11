@@ -1,5 +1,15 @@
 ---
-import { anyCopy, bestCopy, channelById, displayTitle, gameById, premieredOn, trailerPlatforms } from '../lib/data';
+import {
+  anyCopy,
+  bestCopy,
+  channelById,
+  displayTitle,
+  gameById,
+  genreValue,
+  premieredOn,
+  trailerGenres,
+  trailerPlatforms,
+} from '../lib/data';
 import { formatDate, TYPE_LABEL } from '../lib/format';
 import type { Trailer } from '../lib/types';
 import { href } from '../lib/url';
@@ -17,11 +27,17 @@ const channel = copy ? channelById(copy.channelId) : undefined;
 const game = gameById(trailer.gameId);
 const media = premieredOn(trailer);
 const title = displayTitle(trailer);
-// Read by FilterBar: which platforms and which kinds of trailer this card counts as.
+// Read by FilterBar: which platforms, genres and kinds of trailer this card counts as.
 const filterTypes = [trailer.type, trailer.worldPremiere ? 'premiere' : ''].filter(Boolean).join(' ');
+const filterGenres = trailerGenres(trailer).map(genreValue).join(' ');
 ---
 
-<article class="card" data-f-platform={trailerPlatforms(trailer).join(' ')} data-f-type={filterTypes}>
+<article
+  class="card"
+  data-f-platform={trailerPlatforms(trailer).join(' ')}
+  data-f-genre={filterGenres}
+  data-f-type={filterTypes}
+>
   {
     copy ? (
       <LiteYouTube id={copy.youtubeId} title={title} />

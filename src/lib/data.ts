@@ -65,7 +65,26 @@ export function premieredOn(t: Trailer): Channel | undefined {
   return ch?.kind === 'media' ? ch : undefined;
 }
 
+// A trailer's platforms and genres come from its game, so they stay empty
+// until the trailer is matched to one (the IGDB import).
 export const trailerPlatforms = (t: Trailer): Platform[] => gameById(t.gameId)?.platforms ?? [];
+export const trailerGenres = (t: Trailer): string[] => gameById(t.gameId)?.genres ?? [];
+
+/** Genre name → filter value: "Role-playing (RPG)" → "role-playing-rpg". */
+export const genreValue = (genre: string) =>
+  genre
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+/** Genre filter options for a set of items (one genre list per item), most common first. */
+export function genreOptions(genreLists: string[][]) {
+  const counts = new Map<string, number>();
+  for (const list of genreLists) for (const g of new Set(list)) counts.set(g, (counts.get(g) ?? 0) + 1);
+  return [...counts]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([g]) => ({ value: genreValue(g), label: g }));
+}
 
 export const firstSeen = (t: Trailer) => Math.min(...t.copies.map((c) => time(c.publishedAt)));
 

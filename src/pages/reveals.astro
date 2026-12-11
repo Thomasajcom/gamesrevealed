@@ -1,9 +1,8 @@
 ---
-import FilterBar from '../components/FilterBar.astro';
+import Filters from '../components/Filters.astro';
 import TrailerCard from '../components/TrailerCard.astro';
 import Base from '../layouts/Base.astro';
-import { channels, trailers } from '../lib/data';
-import { PLATFORM_LABEL, PLATFORMS } from '../lib/format';
+import { channels, genreOptions, trailerGenres, trailerPlatforms, trailers } from '../lib/data';
 ---
 
 <Base title="New reveals" description="Official reveal and announcement trailers for PC and console games, newest first.">
@@ -12,27 +11,18 @@ import { PLATFORM_LABEL, PLATFORMS } from '../lib/format';
     <p class="lead">Official trailers from {channels.length} publisher, platform and showcase channels, newest first.</p>
   </header>
 
-  <div class="filters">
-    <FilterBar
-      name="platform"
-      mode="multi"
-      label="My platforms"
-      storage="gr:platforms"
-      options={PLATFORMS.map((p) => ({ value: p, label: PLATFORM_LABEL[p] }))}
-    />
-    <FilterBar
-      name="type"
-      mode="single"
-      label="Show"
-      options={[
-        { value: '', label: 'All trailers' },
-        { value: 'reveal', label: 'Reveals' },
-        { value: 'premiere', label: 'World premieres' },
-        { value: 'release-date', label: 'Release dates' },
-        { value: 'gameplay', label: 'Gameplay' },
-      ]}
-    />
-  </div>
+  <Filters
+    platforms={trailers.some((t) => trailerPlatforms(t).length > 0)}
+    genres={genreOptions(trailers.map(trailerGenres))}
+    types={[
+      { value: '', label: 'All trailers' },
+      { value: 'reveal', label: 'Reveals' },
+      { value: 'premiere', label: 'World premieres' },
+      { value: 'release-date', label: 'Release dates' },
+      { value: 'gameplay', label: 'Gameplay' },
+    ]}
+  />
 
-  <div class="grid">{trailers.map((t) => <TrailerCard trailer={t} />)}</div>
+  <div class="grid" data-filterable>{trailers.map((t) => <TrailerCard trailer={t} />)}</div>
+  <p class="empty" data-filter-empty hidden>No trailers match these filters.</p>
 </Base>

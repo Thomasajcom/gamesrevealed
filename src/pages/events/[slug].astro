@@ -1,9 +1,9 @@
 ---
-import FilterBar from '../../components/FilterBar.astro';
+import Filters from '../../components/Filters.astro';
 import LiteYouTube from '../../components/LiteYouTube.astro';
 import TrailerCard from '../../components/TrailerCard.astro';
 import Base from '../../layouts/Base.astro';
-import { eventStatus, events, trailersForEvent } from '../../lib/data';
+import { eventStatus, events, genreOptions, trailerGenres, trailerPlatforms, trailersForEvent } from '../../lib/data';
 import { formatDate, STATUS_LABEL } from '../../lib/format';
 import type { ShowEvent } from '../../lib/types';
 
@@ -62,24 +62,24 @@ const dated = list.filter((t) => t.type === 'release-date').length;
           <strong>{list.length}</strong> trailers · <strong>{premieres}</strong> world premieres · <strong>{dated}</strong>{' '}
           release dates
         </p>
-        <div class="filters">
-          <FilterBar
-            name="type"
-            mode="single"
-            label="Show"
-            options={[
-              { value: '', label: 'Everything' },
-              { value: 'premiere', label: 'World premieres' },
-              { value: 'release-date', label: 'Release dates' },
-              { value: 'gameplay', label: 'Gameplay' },
-            ]}
-          />
-        </div>
-        <div class="grid">
+        <Filters
+          platforms={list.some((t) => trailerPlatforms(t).length > 0)}
+          genres={genreOptions(list.map(trailerGenres))}
+          types={[
+            { value: '', label: 'Everything' },
+            { value: 'premiere', label: 'World premieres' },
+            { value: 'release-date', label: 'Release dates' },
+            { value: 'gameplay', label: 'Gameplay' },
+          ]}
+        />
+        <div class="grid" data-filterable>
           {list.map((t, i) => (
             <TrailerCard trailer={t} index={i + 1} />
           ))}
         </div>
+        <p class="empty" data-filter-empty hidden>
+          No trailers from this show match these filters.
+        </p>
       </section>
     ) : (
       status !== 'upcoming' && <p class="empty">Trailers appear here as they go up on official channels.</p>

@@ -1,28 +1,37 @@
 ---
 // A row of filter chips. Any element on the page with a matching
 // data-f-<name> attribute (space-separated values) is shown or hidden.
-//   mode "multi":  toggle any number of values; an element with no values always shows
-//   mode "single": pick one value; the empty value means "everything"
-// With `storage`, the choice is remembered in the browser (used for "My platforms").
+//   mode "exclude": everything starts on; turn off what you don't want.
+//                   An element with no values always shows (used for "My platforms",
+//                   so a trailer whose platforms aren't known yet is never hidden).
+//   mode "include": everything starts off, meaning "show all"; pick values to narrow down.
+//                   Once something is picked, elements with no values are hidden (used for genres).
+//   mode "single":  pick exactly one value; the empty value means "everything".
+// With `storage`, the choice is remembered in the browser and shared by every
+// filter bar using the same key, so "My platforms" is chosen once for the whole site.
+//
+// Lists that are filtered carry data-filterable. When everything in one is hidden,
+// a following [data-filter-empty] message shows, or its [data-filter-section] hides.
 interface Option {
   value: string;
   label: string;
 }
 interface Props {
-  name: 'platform' | 'type';
-  mode: 'multi' | 'single';
+  name: 'platform' | 'genre' | 'type';
+  mode: 'exclude' | 'include' | 'single';
   label: string;
   options: Option[];
   storage?: string;
 }
 const { name, mode, label, options, storage } = Astro.props;
+const startsPressed = (i: number) => mode === 'exclude' || (mode === 'single' && i === 0);
 ---
 
 <div class="filter-bar" role="group" aria-label={label} data-filter={name} data-mode={mode} data-storage={storage}>
   <span class="filter-label">{label}</span>
   {
     options.map((o, i) => (
-      <button type="button" class="chip" data-value={o.value} aria-pressed={mode === 'multi' || i === 0 ? 'true' : 'false'}>
+      <button type="button" class="chip" data-value={o.value} aria-pressed={String(startsPressed(i))}>
         {o.label}
       </button>
     ))
@@ -30,44 +39,65 @@ const { name, mode, label, options, storage } = Astro.props;
 </div>
 
 <script>
+  const HIDDEN = '[data-hide-platform], [data-hide-genre], [data-hide-type]';
+
+  function updateEmptyStates() {
+    for (const list of document.querySelectorAll<HTMLElement>('[data-filterable]')) {
+      const items = [...list.children];
+      const nothingLeft = items.length > 0 && items.every((i) => i.matches(HIDDEN));
+      const section = list.closest<HTMLElement>('[data-filter-section]');
+      if (section) section.hidden = nothingLeft;
+      const message = list.nextElementSibling as HTMLElement | null;
+      if (message?.hasAttribute('data-filter-empty')) message.hidden = !nothingLeft;
+    }
+  }
+
   for (const bar of document.querySelectorAll<HTMLElement>('[data-filter]')) {
     const name = bar.dataset.filter!;
-    const multi = bar.dataset.mode === 'multi';
+    const mode = bar.dataset.mode as 'exclude' | 'include' | 'single';
     const key = bar.dataset.storage;
     const buttons = [...bar.querySelectorAll<HTMLButtonElement>('button[data-value]')];
     const all = buttons.map((b) => b.dataset.value!);
-    let selected: string[] = multi ? all : [all[0]];
+    let selected: string[] = mode === 'exclude' ? all : mode === 'include' ? [] : [all[0]];
 
     if (key) {
       try {
         const saved = JSON.parse(localStorage.getItem(key) ?? 'null');
-        if (Array.isArray(saved) && saved.length) selected = saved.filter((v) => all.includes(v));
+        if (Array.isArray(saved)) {
+          const valid = saved.filter((v) => all.includes(v));
+          if (valid.length || mode === 'include') selected = valid;
+        }
       } catch {
         // ignore a broken saved value
       }
     }
 
+    const shows = (values: string[]) => {
+      if (mode === 'exclude') return values.length === 0 || values.some((v) => selected.includes(v));
+      if (mode === 'include') return selected.length === 0 || values.some((v) => selected.includes(v));
+      return selected[0] === '' || values.includes(selected[0]);
+    };
+
     const apply = () => {
       for (const b of buttons) b.setAttribute('aria-pressed', String(selected.includes(b.dataset.value!)));
       for (const el of document.querySelectorAll<HTMLElement>(`[data-f-${name}]`)) {
         const values = (el.getAttribute(`data-f-${name}`) ?? '').split(' ').filter(Boolean);
-        const show = multi
-          ? values.length === 0 || values.some((v) => selected.includes(v))
-          : selected[0] === '' || values.includes(selected[0]);
-        el.toggleAttribute(`data-hide-${name}`, !show);
+        el.toggleAttribute(`data-hide-${name}`, !shows(values));
       }
       if (key) localStorage.setItem(key, JSON.stringify(selected));
+      updateEmptyStates();
     };
 
     bar.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-value]');
       if (!b) return;
       const v = b.dataset.value!;
-      if (multi) {
-        selected = selected.includes(v) ? selected.filter((x) => x !== v) : [...selected, v];
-        if (!selected.length) selected = all;
-      } else {
+      if (mode === 'single') {
         selected = [v];
+      } else {
+        selected = selected.includes(v) ? selected.filter((x) => x !== v) : [...selected, v];
+        // "My platforms" can't be emptied: turning off the last one turns them all back on.
+        if (mode === 'exclude' && !selected.length) selected = all;
       }
       apply();
     });
