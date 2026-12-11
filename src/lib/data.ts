@@ -2,6 +2,7 @@ import channelsJson from '../../data/channels.json';
 import eventsJson from '../../data/events.json';
 import gamesJson from '../../data/games.json';
 import trailersJson from '../../data/trailers.json';
+import { TYPE_LABEL } from './format';
 import type {
   Channel,
   ChannelKind,
@@ -58,6 +59,31 @@ export function cleanTitle(title: string): string {
 
 export const displayTitle = (t: Trailer) => cleanTitle(bestCopy(t)?.title ?? t.title);
 
+const TRAILER_WORDS =
+  /^(.+?)\s+((?:official\s+)?(?:world premiere|reveal|announcement|announce|launch|release date|gameplay|story|cinematic|teaser|overview)?\s*(?:trailer|teaser|video)\b.*)$/i;
+
+/**
+ * Splits a trailer title into the game's name (the headline) and what kind of
+ * trailer it is (the line under it):
+ *   "Dawnfire - Announcement Trailer"              → Dawnfire / Announcement Trailer
+ *   "Injustice 3 World Premiere Trailer"           → Injustice 3 / World Premiere Trailer
+ * A matched game's own name always wins.
+ */
+export function titleParts(t: Trailer): { name: string; label: string } {
+  const full = displayTitle(t);
+  let name = full;
+  let label = '';
+  const dashed = full.split(/\s[-–—]\s/);
+  if (dashed.length > 1) {
+    name = dashed[0];
+    label = dashed.slice(1).join(' – ');
+  } else {
+    const m = full.match(TRAILER_WORDS);
+    if (m) [, name, label] = m;
+  }
+  return { name: gameById(t.gameId)?.name ?? name, label: label || TYPE_LABEL[t.type] };
+}
+
 /** The media channel a trailer premiered on, while no official copy exists yet. */
 export function premieredOn(t: Trailer): Channel | undefined {
   const c = bestCopy(t);
@@ -98,6 +124,9 @@ export function eventStatus(e: ShowEvent, now = Date.now()): EventStatus {
   if (now < start) return 'upcoming';
   return now < end ? 'live' : 'ended';
 }
+
+/** The trailer that represents an event in banners: its first world premiere, else its first trailer. */
+export const eventLead = (list: Trailer[]) => list.find((t) => t.worldPremiere) ?? list[0];
 
 /** Trailers shown at an event, in the order they went up (a stand-in for the order shown). */
 export function trailersForEvent(e: ShowEvent): Trailer[] {

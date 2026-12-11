@@ -1,11 +1,19 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { eventStatus, events, trailersForEvent } from '../../lib/data';
+import { bestCopy, eventLead, eventStatus, events, trailersForEvent } from '../../lib/data';
 import { formatDate, STATUS_LABEL } from '../../lib/format';
+import type { ShowEvent } from '../../lib/types';
 import { href } from '../../lib/url';
+import { thumbnail, thumbnailFallback } from '../../lib/youtube';
 
 const upcoming = events.filter((e) => eventStatus(e) !== 'ended').reverse();
 const past = events.filter((e) => eventStatus(e) === 'ended');
+
+const row = (e: ShowEvent) => {
+  const list = trailersForEvent(e);
+  const lead = eventLead(list);
+  return { event: e, status: eventStatus(e), count: list.length, imageId: lead && bestCopy(lead)?.youtubeId };
+};
 ---
 
 <Base title="Events" description="Every game showcase on one page each: The Game Awards, Summer Game Fest, Nintendo Directs, State of Play and more.">
@@ -19,12 +27,15 @@ const past = events.filter((e) => eventStatus(e) === 'ended');
     {
       upcoming.length ? (
         <ul class="event-list">
-          {upcoming.map((e) => (
+          {upcoming.map(row).map((r) => (
             <li>
-              <a href={href(`events/${e.slug}`)}>
-                <span class={`status status-${eventStatus(e)}`}>{STATUS_LABEL[eventStatus(e)]}</span>
-                <strong>{e.name}</strong>
-                <span>{formatDate(e.startsAt)}</span>
+              <a class="event-row" href={href(`events/${r.event.slug}`)}>
+                <span class="no-image" />
+                <div>
+                  <span class:list={['pill', r.status === 'live' ? 'live' : 'solid']}>{STATUS_LABEL[r.status]}</span>
+                  <h3>{r.event.name}</h3>
+                  <p class="muted">{formatDate(r.event.startsAt)}</p>
+                </div>
               </a>
             </li>
           ))}
@@ -39,13 +50,19 @@ const past = events.filter((e) => eventStatus(e) === 'ended');
     <h2>Past events</h2>
     <ul class="event-list">
       {
-        past.map((e) => (
+        past.map(row).map((r) => (
           <li>
-            <a href={href(`events/${e.slug}`)}>
-              <strong>{e.name}</strong>
-              <span>
-                {formatDate(e.startsAt)} · {trailersForEvent(e).length} trailers
-              </span>
+            <a class="event-row" href={href(`events/${r.event.slug}`)}>
+              {r.imageId ? (
+                <img src={thumbnail(r.imageId)} onerror={thumbnailFallback(r.imageId)} alt="" loading="lazy" />
+              ) : (
+                <span class="no-image" />
+              )}
+              <div>
+                <h3>{r.event.name}</h3>
+                <p class="muted">{formatDate(r.event.startsAt)}</p>
+              </div>
+              <span class="count">{r.count} trailers →</span>
             </a>
           </li>
         ))

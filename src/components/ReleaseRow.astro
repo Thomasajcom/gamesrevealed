@@ -1,0 +1,31 @@
+---
+// One release in the calendar: a big date block, the game, and its platforms and labels.
+import { genreValue, type CalendarEntry } from '../lib/data';
+import { formatDate, PLATFORM_LABEL, SUBSCRIPTION_LABEL } from '../lib/format';
+import { href } from '../lib/url';
+
+interface Props {
+  entry: CalendarEntry;
+}
+const { entry } = Astro.props;
+const d = new Date(entry.date);
+const day = d.getUTCDate();
+const month = d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' });
+---
+
+<li
+  class="release"
+  data-f-platform={entry.platforms.join(' ')}
+  data-f-genre={(entry.game.genres ?? []).map(genreValue).join(' ')}
+>
+  <div class="release-date"><span class="day">{day}</span><span class="mon">{month}</span></div>
+  <div>
+    <a class="release-name" href={href(`games/${entry.game.slug}`)}>{entry.game.name}</a>
+    <div class="pills">
+      {entry.platforms.map((p) => <span class="pill">{PLATFORM_LABEL[p]}</span>)}
+      {entry.earlyAccess && <span class="pill warn">Early access</span>}
+      {entry.earlyPlay && <span class="pill warn">Play early from {formatDate(entry.earlyPlay)}</span>}
+      {entry.game.dayOne?.map((s) => <span class="pill hot">{SUBSCRIPTION_LABEL[s]}</span>)}
+    </div>
+  </div>
+</li>

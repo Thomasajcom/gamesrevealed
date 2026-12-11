@@ -10,26 +10,28 @@ import { SITE } from '../lib/site';
     <p class="lead">{SITE.tagline}</p>
   </header>
 
-  <section>
-    <h2>Official trailers only</h2>
-    <p>
-      Every video here was made by a game's publisher, its studio or a platform holder, and is embedded from their YouTube
-      channel. Gameplay recorded by media outlets, previews and reviews never appear.
-    </p>
-    <p>
-      Some trailers premiere on a media channel such as IGN. They show here right away, labeled "Premiered on IGN", and
-      switch to the publisher's own upload when it appears.
-    </p>
-  </section>
+  <div class="prose">
+    <section>
+      <h2>Official trailers only</h2>
+      <p>
+        Every video here was made by a game's publisher, its studio or a platform holder, and is embedded from their
+        YouTube channel. Gameplay recorded by media outlets, previews and reviews never appear.
+      </p>
+      <p>
+        Some trailers premiere on a media channel such as IGN. They show here right away, labeled "Premiered on IGN",
+        and switch to the publisher's own upload when it appears.
+      </p>
+    </section>
 
-  <section>
-    <h2>Which games</h2>
-    <p>Games coming to PS5, Xbox Series X|S, Nintendo Switch 2 or PC. Mobile-only games are not included.</p>
-  </section>
+    <section>
+      <h2>Which games</h2>
+      <p>Games coming to PS5, Xbox Series X|S, Nintendo Switch 2 or PC. Mobile-only games are not included.</p>
+    </section>
 
-  <section>
-    <h2>Where the trailers come from</h2>
-    <p>{channels.length} official channels so far:</p>
-    <p class="muted">{channels.map((c) => c.name).join(' · ')}</p>
-  </section>
+    <section>
+      <h2>Where the trailers come from</h2>
+      <p>{channels.length} official channels so far:</p>
+      <div class="pills">{channels.map((c) => <span class="pill">{c.name}</span>)}</div>
+    </section>
+  </div>
 </Base>

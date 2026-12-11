@@ -1,10 +1,10 @@
 ---
+import EventHero from '../../components/EventHero.astro';
 import Filters from '../../components/Filters.astro';
 import LiteYouTube from '../../components/LiteYouTube.astro';
 import TrailerCard from '../../components/TrailerCard.astro';
 import Base from '../../layouts/Base.astro';
 import { eventStatus, events, genreOptions, trailerGenres, trailerPlatforms, trailersForEvent } from '../../lib/data';
-import { formatDate, STATUS_LABEL } from '../../lib/format';
 import type { ShowEvent } from '../../lib/types';
 
 export function getStaticPaths() {
@@ -17,16 +17,10 @@ interface Props {
 const { event } = Astro.props;
 const status = eventStatus(event);
 const list = trailersForEvent(event);
-const premieres = list.filter((t) => t.worldPremiere).length;
-const dated = list.filter((t) => t.type === 'release-date').length;
 ---
 
 <Base title={event.name} description={`Every official trailer from ${event.name}, in the order they were shown.`}>
-  <header class="page-head">
-    <span class={`status status-${status}`}>{STATUS_LABEL[status]}</span>
-    <h1>{event.name}</h1>
-    <p class="lead"><time datetime={event.startsAt} data-local>{formatDate(event.startsAt)}</time></p>
-  </header>
+  <EventHero event={event} />
 
   {
     status === 'upcoming' && (
@@ -40,7 +34,11 @@ const dated = list.filter((t) => t.type === 'release-date').length;
         {event.confirmed?.length ? (
           <>
             <h2>Confirmed to appear</h2>
-            <p>{event.confirmed.join(' · ')}</p>
+            <div class="pills">
+              {event.confirmed.map((c) => (
+                <span class="pill">{c}</span>
+              ))}
+            </div>
           </>
         ) : null}
       </section>
@@ -50,7 +48,7 @@ const dated = list.filter((t) => t.type === 'release-date').length;
   {
     status === 'live' && event.liveId && (
       <section class="player">
-        <LiteYouTube id={event.liveId} title={`${event.name} livestream`} />
+        <LiteYouTube id={event.liveId} title={`${event.name} livestream`} eager />
       </section>
     )
   }
@@ -58,10 +56,9 @@ const dated = list.filter((t) => t.type === 'release-date').length;
   {
     list.length > 0 ? (
       <section>
-        <p class="stats">
-          <strong>{list.length}</strong> trailers · <strong>{premieres}</strong> world premieres · <strong>{dated}</strong>{' '}
-          release dates
-        </p>
+        <div class="section-head">
+          <h2>Every trailer, in show order</h2>
+        </div>
         <Filters
           platforms={list.some((t) => trailerPlatforms(t).length > 0)}
           genres={genreOptions(list.map(trailerGenres))}
@@ -72,7 +69,7 @@ const dated = list.filter((t) => t.type === 'release-date').length;
             { value: 'gameplay', label: 'Gameplay' },
           ]}
         />
-        <div class="grid" data-filterable>
+        <div class="mosaic" data-filterable>
           {list.map((t, i) => (
             <TrailerCard trailer={t} index={i + 1} />
           ))}
@@ -89,7 +86,9 @@ const dated = list.filter((t) => t.type === 'release-date').length;
   {
     status === 'ended' && event.recordingId && (
       <section>
-        <h2>Full show</h2>
+        <div class="section-head">
+          <h2>The full show</h2>
+        </div>
         <div class="player">
           <LiteYouTube id={event.recordingId} title={`${event.name}: full show`} />
         </div>
@@ -99,10 +98,6 @@ const dated = list.filter((t) => t.type === 'release-date').length;
 </Base>
 
 <script>
-  for (const el of document.querySelectorAll<HTMLTimeElement>('time[data-local]')) {
-    el.textContent = new Date(el.dateTime).toLocaleString(undefined, { dateStyle: 'long', timeStyle: 'short' });
-  }
-
   for (const el of document.querySelectorAll<HTMLElement>('[data-countdown]')) {
     const start = Date.parse(el.dataset.countdown!);
     const tick = () => {

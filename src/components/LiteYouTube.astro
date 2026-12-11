@@ -3,15 +3,25 @@
 // button, swapped for the real (no-cookie) embed on click. Without JavaScript
 // it is a plain link to the video on YouTube, which also covers age-restricted
 // videos that refuse to play when embedded.
+import { thumbnail, thumbnailFallback, watchUrl } from '../lib/youtube';
+
 interface Props {
   id: string;
   title: string;
+  /** Load the thumbnail right away (for the first thing on a page). */
+  eager?: boolean;
 }
-const { id, title } = Astro.props;
+const { id, title, eager = false } = Astro.props;
 ---
 
-<a class="lyt" href={`https://www.youtube.com/watch?v=${id}`} data-yt={id} data-title={title}>
-  <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" />
+<a class="lyt" href={watchUrl(id)} data-yt={id} data-title={title}>
+  <img
+    src={thumbnail(id)}
+    onerror={thumbnailFallback(id)}
+    alt=""
+    loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
+  />
   <span class="lyt-play" aria-hidden="true"></span>
   <span class="visually-hidden">Play: {title}</span>
 </a>
@@ -20,7 +30,7 @@ const { id, title } = Astro.props;
   document.addEventListener('click', (e) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return;
     const link = (e.target as HTMLElement).closest<HTMLAnchorElement>('a.lyt');
-    if (!link) return;
+    if (!link?.dataset.yt) return;
     e.preventDefault();
     const frame = document.createElement('iframe');
     frame.className = 'lyt lyt-frame';

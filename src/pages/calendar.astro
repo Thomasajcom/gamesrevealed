@@ -1,9 +1,9 @@
 ---
 import Filters from '../components/Filters.astro';
+import ReleaseRow from '../components/ReleaseRow.astro';
 import Base from '../layouts/Base.astro';
 import { calendarEntries, comingEventually, games, genreOptions, genreValue, type CalendarEntry } from '../lib/data';
-import { formatDate, formatMonth, formatRelease, PLATFORM_LABEL, SUBSCRIPTION_LABEL } from '../lib/format';
-import type { Game } from '../lib/types';
+import { formatMonth, formatRelease, PLATFORM_LABEL } from '../lib/format';
 import { href } from '../lib/url';
 
 const months = new Map<string, CalendarEntry[]>();
@@ -13,8 +13,6 @@ for (const e of calendarEntries()) {
 }
 const eventually = comingEventually();
 const hasSamples = games.some((g) => g.sample);
-const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
-const genresOf = (g: Game) => (g.genres ?? []).map(genreValue).join(' ');
 ---
 
 <Base title="Release calendar" description="Release dates for upcoming PC and console games, per platform, each with its latest official trailer.">
@@ -33,18 +31,7 @@ const genresOf = (g: Game) => (g.genres ?? []).map(genreValue).join(' ');
         <h2>{formatMonth(month)}</h2>
         <ul class="release-list" data-filterable>
           {entries.map((e) => (
-            <li data-f-platform={e.platforms.join(' ')} data-f-genre={genresOf(e.game)}>
-              <span class="date">{shortDate.format(new Date(e.date))}</span>
-              <a class="game" href={href(`games/${e.game.slug}`)}>
-                {e.game.name}
-              </a>
-              <span class="platforms">{e.platforms.map((p) => PLATFORM_LABEL[p]).join(', ')}</span>
-              {e.earlyAccess && <span class="label">Early access</span>}
-              {e.earlyPlay && <span class="label">Play early from {formatDate(e.earlyPlay)}</span>}
-              {e.game.dayOne?.map((s) => (
-                <span class="label accent">{SUBSCRIPTION_LABEL[s]}</span>
-              ))}
-            </li>
+            <ReleaseRow entry={e} />
           ))}
         </ul>
       </section>
@@ -59,13 +46,27 @@ const genresOf = (g: Game) => (g.genres ?? []).map(genreValue).join(' ');
           {eventually.map((g) => {
             const undated = g.releases.filter((r) => !r.date);
             return (
-              <li data-f-platform={undated.map((r) => r.platform).join(' ')} data-f-genre={genresOf(g)}>
-                <a class="game" href={href(`games/${g.slug}`)}>
-                  {g.name}
-                </a>
-                <span class="platforms">
-                  {undated.map((r) => `${PLATFORM_LABEL[r.platform]}: ${formatRelease(r)}`).join(' · ')}
-                </span>
+              <li
+                class="release"
+                data-f-platform={undated.map((r) => r.platform).join(' ')}
+                data-f-genre={(g.genres ?? []).map(genreValue).join(' ')}
+              >
+                <div class="release-date">
+                  <span class="day">?</span>
+                  <span class="mon">TBA</span>
+                </div>
+                <div>
+                  <a class="release-name" href={href(`games/${g.slug}`)}>
+                    {g.name}
+                  </a>
+                  <div class="pills">
+                    {undated.map((r) => (
+                      <span class="pill">
+                        {PLATFORM_LABEL[r.platform]}: {formatRelease(r)}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </li>
             );
           })}

@@ -23,6 +23,8 @@ import { channels, genreOptions, trailerGenres, trailerPlatforms, trailers } fro
     ]}
   />
 
-  <div class="grid" data-filterable>{trailers.map((t) => <TrailerCard trailer={t} />)}</div>
+  <div class="mosaic" data-filterable>
+    {trailers.map((t, i) => <TrailerCard trailer={t} featured={i === 0} />)}
+  </div>
   <p class="empty" data-filter-empty hidden>No trailers match these filters.</p>
 </Base>

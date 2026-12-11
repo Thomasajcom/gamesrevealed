@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/inter';
 import '../styles/global.css';
 import { SITE } from '../lib/site';
 import { asset, href } from '../lib/url';
@@ -27,7 +29,7 @@ const nav = [
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     {SITE.noindex && <meta name="robots" content="noindex, nofollow" />}
-    <meta name="theme-color" content="#0b0b10" />
+    <meta name="theme-color" content="#eceef1" />
     <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
     <link rel="canonical" href={new URL(path, Astro.site)} />
     <meta property="og:type" content="website" />
@@ -38,8 +40,16 @@ const nav = [
   <body>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href={href()}>Games <span>Revealed</span></a>
-        <nav aria-label="Main">
+        <a class="brand" href={href()} aria-label={`${SITE.name} home`}>
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M2 12 C5.5 5.6 18.5 5.6 22 12 C18.5 18.4 5.5 18.4 2 12 Z" fill="#fff"></path>
+              <path d="M10.2 8.9 L15 12 L10.2 15.1 Z" fill="#ff4436"></path>
+            </svg>
+          </span>
+          <span class="brand-name">Games <span>Revealed</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
           {
             nav.map((n) => (
               <a href={href(n.path)} aria-current={path.startsWith(href(n.path)) ? 'page' : undefined}>
@@ -50,11 +60,14 @@ const nav = [
         </nav>
       </div>
     </header>
+
     <main class="wrap">
       <slot />
     </main>
+
     <footer class="site-footer">
       <div class="wrap">
+        <p class="footer-brand">Games <span>Revealed</span></p>
         <p>{SITE.tagline}</p>
         <p class="muted">
           Trailers are embedded from official YouTube channels. {SITE.name} is not affiliated with any publisher,

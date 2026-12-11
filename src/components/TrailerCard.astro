@@ -3,60 +3,68 @@ import {
   anyCopy,
   bestCopy,
   channelById,
-  displayTitle,
   gameById,
   genreValue,
   premieredOn,
+  titleParts,
   trailerGenres,
   trailerPlatforms,
 } from '../lib/data';
-import { formatDate, TYPE_LABEL } from '../lib/format';
+import { formatDate } from '../lib/format';
 import type { Trailer } from '../lib/types';
 import { href } from '../lib/url';
+import { watchUrl } from '../lib/youtube';
 import LiteYouTube from './LiteYouTube.astro';
 
 interface Props {
   trailer: Trailer;
   /** Position in a show, for event pages. */
   index?: number;
+  /** Spans two columns and two rows, with a bigger headline. */
+  featured?: boolean;
 }
-const { trailer, index } = Astro.props;
+const { trailer, index, featured = false } = Astro.props;
 
 const copy = bestCopy(trailer);
 const channel = copy ? channelById(copy.channelId) : undefined;
 const game = gameById(trailer.gameId);
 const media = premieredOn(trailer);
-const title = displayTitle(trailer);
+const { name, label } = titleParts(trailer);
+const hasPills = index !== undefined || trailer.worldPremiere || media;
 // Read by FilterBar: which platforms, genres and kinds of trailer this card counts as.
 const filterTypes = [trailer.type, trailer.worldPremiere ? 'premiere' : ''].filter(Boolean).join(' ');
 const filterGenres = trailerGenres(trailer).map(genreValue).join(' ');
 ---
 
 <article
-  class="card"
+  class:list={['card', { featured }]}
   data-f-platform={trailerPlatforms(trailer).join(' ')}
   data-f-genre={filterGenres}
   data-f-type={filterTypes}
 >
   {
     copy ? (
-      <LiteYouTube id={copy.youtubeId} title={title} />
+      <LiteYouTube id={copy.youtubeId} title={`${name}: ${label}`} eager={featured} />
     ) : (
-      <a class="lyt unplayable" href={`https://www.youtube.com/watch?v=${anyCopy(trailer).youtubeId}`}>
+      <a class="lyt unplayable" href={watchUrl(anyCopy(trailer).youtubeId)}>
         Watch on YouTube
       </a>
     )
   }
   <div class="card-body">
-    <div class="labels">
-      {index !== undefined && <span class="label">#{index}</span>}
-      {trailer.worldPremiere && <span class="label accent">World premiere</span>}
-      <span class="label">{TYPE_LABEL[trailer.type]}</span>
-      {media && <span class="label warn">Premiered on {media.name}</span>}
-    </div>
-    <h3><a href={href(`trailers/${trailer.id}`)}>{title}</a></h3>
+    {
+      hasPills && (
+        <div class="pills">
+          {index !== undefined && <span class="pill num">#{index}</span>}
+          {trailer.worldPremiere && <span class="pill hot">World premiere</span>}
+          {media && <span class="pill warn">Premiered on {media.name}</span>}
+        </div>
+      )
+    }
+    <h3 class="card-title"><a href={href(`trailers/${trailer.id}`)}>{name}</a></h3>
+    <p class="card-kicker">{label}</p>
     <p class="meta">
-      {game && <a href={href(`games/${game.slug}`)}>{game.name}</a>}
+      {game && <a href={href(`games/${game.slug}`)}>Game page</a>}
       {game && ' · '}
       {channel?.name} · {formatDate(trailer.publishedAt)}
     </p>

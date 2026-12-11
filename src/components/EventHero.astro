@@ -1,0 +1,60 @@
+---
+// A big image banner for a showcase: its lead trailer's frame behind the name,
+// status and numbers. On the home page it links to the event page.
+import { bestCopy, eventLead, eventStatus, trailersForEvent } from '../lib/data';
+import { formatDate, STATUS_LABEL } from '../lib/format';
+import type { ShowEvent } from '../lib/types';
+import { href } from '../lib/url';
+import { thumbnail, thumbnailFallback } from '../lib/youtube';
+
+interface Props {
+  event: ShowEvent;
+  /** Link the whole banner to the event page. */
+  link?: boolean;
+  heading?: 'h1' | 'h2';
+}
+const { event, link = false, heading = 'h1' } = Astro.props;
+
+const status = eventStatus(event);
+const list = trailersForEvent(event);
+const lead = eventLead(list);
+const copy = lead && bestCopy(lead);
+const premieres = list.filter((t) => t.worldPremiere).length;
+const dated = list.filter((t) => t.type === 'release-date').length;
+
+const Tag = link ? 'a' : 'div';
+const Heading = heading;
+---
+
+<Tag class="hero-banner" href={link ? href(`events/${event.slug}`) : undefined}>
+  {copy && <img src={thumbnail(copy.youtubeId)} onerror={thumbnailFallback(copy.youtubeId)} alt="" />}
+  <div class="hero-body">
+    <span class:list={['pill', status === 'live' ? 'live' : 'solid']}>{STATUS_LABEL[status]}</span>
+    <Heading>{event.name}</Heading>
+    <p class="hero-stats">
+      <time datetime={event.startsAt} data-local>{formatDate(event.startsAt)}</time>
+      {
+        list.length > 0 && (
+          <>
+            {' · '}
+            <strong>{list.length}</strong> trailers · <strong>{premieres}</strong> world premieres
+            {dated > 0 && (
+              <>
+                {' · '}
+                <strong>{dated}</strong> release dates
+              </>
+            )}
+          </>
+        )
+      }
+    </p>
+    {link && <span class="button">See every trailer →</span>}
+  </div>
+</Tag>
+
+<script>
+  // Show the start time in the visitor's own time zone.
+  for (const el of document.querySelectorAll<HTMLTimeElement>('time[data-local]')) {
+    el.textContent = new Date(el.dateTime).toLocaleString(undefined, { dateStyle: 'long', timeStyle: 'short' });
+  }
+</script>

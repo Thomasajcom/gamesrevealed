@@ -18,8 +18,12 @@ const list = trailersForGame(game);
 
 <Base title={game.name} description={`Official trailers and release dates for ${game.name}.`}>
   <header class="page-head">
+    <div class="pills">
+      {game.genres?.map((g) => <span class="pill">{g}</span>)}
+      {game.dayOne?.map((s) => <span class="pill hot">{SUBSCRIPTION_LABEL[s]}</span>)}
+    </div>
     <h1>{game.name}</h1>
-    <p class="lead">{[game.publisher, ...(game.genres ?? [])].filter(Boolean).join(' · ')}</p>
+    {game.publisher && <p class="lead">{game.publisher}</p>}
   </header>
 
   {game.sample && <p class="note">This is a sample game, here to show the layout.</p>}
@@ -44,19 +48,20 @@ const list = trailersForGame(game);
         }
       </tbody>
     </table>
-    {
-      game.dayOne?.length ? (
-        <div class="labels" style="margin-top: 1rem">
-          {game.dayOne.map((s) => (
-            <span class="label accent">{SUBSCRIPTION_LABEL[s]}</span>
-          ))}
-        </div>
-      ) : null
-    }
   </section>
 
   <section>
     <h2>Trailers</h2>
-    {list.length ? <div class="grid">{list.map((t) => <TrailerCard trailer={t} />)}</div> : <p class="empty">No trailers yet.</p>}
+    {
+      list.length ? (
+        <div class="mosaic">
+          {list.map((t, i) => (
+            <TrailerCard trailer={t} featured={i === 0} />
+          ))}
+        </div>
+      ) : (
+        <p class="empty">No trailers yet.</p>
+      )
+    }
   </section>
 </Base>
