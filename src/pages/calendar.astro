@@ -1,0 +1,82 @@
+---
+import FilterBar from '../components/FilterBar.astro';
+import Base from '../layouts/Base.astro';
+import { calendarEntries, comingEventually, games, type CalendarEntry } from '../lib/data';
+import { formatDate, formatMonth, formatRelease, PLATFORM_LABEL, PLATFORMS, SUBSCRIPTION_LABEL } from '../lib/format';
+import { href } from '../lib/url';
+
+const months = new Map<string, CalendarEntry[]>();
+for (const e of calendarEntries()) {
+  const key = e.date.slice(0, 7);
+  months.set(key, [...(months.get(key) ?? []), e]);
+}
+const eventually = comingEventually();
+const hasSamples = games.some((g) => g.sample);
+const shortDate = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+---
+
+<Base title="Release calendar" description="Release dates for upcoming PC and console games, per platform, each with its latest official trailer.">
+  <header class="page-head">
+    <h1>Release calendar</h1>
+    <p class="lead">Release dates per platform. Vague dates go under "Coming eventually".</p>
+  </header>
+
+  {hasSamples && <p class="note">Sample games for now. Real release dates arrive with the IGDB import.</p>}
+
+  <div class="filters">
+    <FilterBar
+      name="platform"
+      mode="multi"
+      label="My platforms"
+      storage="gr:platforms"
+      options={PLATFORMS.map((p) => ({ value: p, label: PLATFORM_LABEL[p] }))}
+    />
+  </div>
+
+  {
+    [...months].map(([month, entries]) => (
+      <section>
+        <h2>{formatMonth(month)}</h2>
+        <ul class="release-list">
+          {entries.map((e) => (
+            <li data-f-platform={e.platforms.join(' ')}>
+              <span class="date">{shortDate.format(new Date(e.date))}</span>
+              <a class="game" href={href(`games/${e.game.slug}`)}>
+                {e.game.name}
+              </a>
+              <span class="platforms">{e.platforms.map((p) => PLATFORM_LABEL[p]).join(', ')}</span>
+              {e.earlyAccess && <span class="label">Early access</span>}
+              {e.earlyPlay && <span class="label">Play early from {formatDate(e.earlyPlay)}</span>}
+              {e.game.dayOne?.map((s) => (
+                <span class="label accent">{SUBSCRIPTION_LABEL[s]}</span>
+              ))}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+
+  {
+    eventually.length > 0 && (
+      <section>
+        <h2>Coming eventually</h2>
+        <ul class="release-list">
+          {eventually.map((g) => {
+            const undated = g.releases.filter((r) => !r.date);
+            return (
+              <li data-f-platform={undated.map((r) => r.platform).join(' ')}>
+                <a class="game" href={href(`games/${g.slug}`)}>
+                  {g.name}
+                </a>
+                <span class="platforms">
+                  {undated.map((r) => `${PLATFORM_LABEL[r.platform]}: ${formatRelease(r)}`).join(' · ')}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )
+  }
+</Base>

@@ -1,0 +1,48 @@
+---
+import { anyCopy, bestCopy, channelById, displayTitle, gameById, premieredOn, trailerPlatforms } from '../lib/data';
+import { formatDate, TYPE_LABEL } from '../lib/format';
+import type { Trailer } from '../lib/types';
+import { href } from '../lib/url';
+import LiteYouTube from './LiteYouTube.astro';
+
+interface Props {
+  trailer: Trailer;
+  /** Position in a show, for event pages. */
+  index?: number;
+}
+const { trailer, index } = Astro.props;
+
+const copy = bestCopy(trailer);
+const channel = copy ? channelById(copy.channelId) : undefined;
+const game = gameById(trailer.gameId);
+const media = premieredOn(trailer);
+const title = displayTitle(trailer);
+// Read by FilterBar: which platforms and which kinds of trailer this card counts as.
+const filterTypes = [trailer.type, trailer.worldPremiere ? 'premiere' : ''].filter(Boolean).join(' ');
+---
+
+<article class="card" data-f-platform={trailerPlatforms(trailer).join(' ')} data-f-type={filterTypes}>
+  {
+    copy ? (
+      <LiteYouTube id={copy.youtubeId} title={title} />
+    ) : (
+      <a class="lyt unplayable" href={`https://www.youtube.com/watch?v=${anyCopy(trailer).youtubeId}`}>
+        Watch on YouTube
+      </a>
+    )
+  }
+  <div class="card-body">
+    <div class="labels">
+      {index !== undefined && <span class="label">#{index}</span>}
+      {trailer.worldPremiere && <span class="label accent">World premiere</span>}
+      <span class="label">{TYPE_LABEL[trailer.type]}</span>
+      {media && <span class="label warn">Premiered on {media.name}</span>}
+    </div>
+    <h3><a href={href(`trailers/${trailer.id}`)}>{title}</a></h3>
+    <p class="meta">
+      {game && <a href={href(`games/${game.slug}`)}>{game.name}</a>}
+      {game && ' · '}
+      {channel?.name} · {formatDate(trailer.publishedAt)}
+    </p>
+  </div>
+</article>

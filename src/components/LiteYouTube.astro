@@ -1,0 +1,34 @@
+---
+// A YouTube player that costs nothing until clicked: a thumbnail and a play
+// button, swapped for the real (no-cookie) embed on click. Without JavaScript
+// it is a plain link to the video on YouTube, which also covers age-restricted
+// videos that refuse to play when embedded.
+interface Props {
+  id: string;
+  title: string;
+}
+const { id, title } = Astro.props;
+---
+
+<a class="lyt" href={`https://www.youtube.com/watch?v=${id}`} data-yt={id} data-title={title}>
+  <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" />
+  <span class="lyt-play" aria-hidden="true"></span>
+  <span class="visually-hidden">Play: {title}</span>
+</a>
+
+<script>
+  document.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const link = (e.target as HTMLElement).closest<HTMLAnchorElement>('a.lyt');
+    if (!link) return;
+    e.preventDefault();
+    const frame = document.createElement('iframe');
+    frame.className = 'lyt lyt-frame';
+    frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.yt}?autoplay=1&rel=0`;
+    frame.title = link.dataset.title ?? 'Trailer';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    link.replaceWith(frame);
+  });
+</script>

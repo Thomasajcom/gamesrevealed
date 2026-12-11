@@ -1,0 +1,66 @@
+---
+import '../styles/global.css';
+import { SITE } from '../lib/site';
+import { asset, href } from '../lib/url';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = SITE.description } = Astro.props;
+const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name}: official game trailers`;
+const path = Astro.url.pathname;
+
+const nav = [
+  { label: 'Reveals', path: 'reveals' },
+  { label: 'Events', path: 'events' },
+  { label: 'Calendar', path: 'calendar' },
+  { label: 'About', path: 'about' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {SITE.noindex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#0b0b10" />
+    <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(path, Astro.site)} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href={href()}>Games <span>Revealed</span></a>
+        <nav aria-label="Main">
+          {
+            nav.map((n) => (
+              <a href={href(n.path)} aria-current={path.startsWith(href(n.path)) ? 'page' : undefined}>
+                {n.label}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{SITE.tagline}</p>
+        <p class="muted">
+          Trailers are embedded from official YouTube channels. {SITE.name} is not affiliated with any publisher,
+          platform or event.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

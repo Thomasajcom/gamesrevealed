@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/url';
+---
+
+<Base title="Not found">
+  <header class="page-head">
+    <h1>Nothing revealed here</h1>
+    <p class="lead">That page doesn't exist. <a href={href()}>Back to the latest trailers</a>.</p>
+  </header>
+</Base>

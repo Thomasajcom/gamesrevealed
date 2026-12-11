@@ -1,0 +1,524 @@
+:root {
+  --bg: #0b0b10;
+  --surface: #15151d;
+  --surface-2: #1d1d28;
+  --border: #2a2a38;
+  --text: #ececf1;
+  --muted: #9a9aab;
+  --accent: #ff5a4e;
+  --accent-soft: rgb(255 90 78 / 0.14);
+  --warn: #f5b83d;
+  --warn-soft: rgb(245 184 61 / 0.14);
+  --live: #ff3b3b;
+  --radius: 12px;
+  --wrap: 1200px;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.35rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+.wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---- Header & footer ---- */
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgb(11 11 16 / 0.85);
+  backdrop-filter: blur(10px);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 60px;
+}
+
+.logo {
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+  font-size: 1.15rem;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.site-header nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current='page'] {
+  color: var(--text);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 4rem;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+/* ---- Page structure ---- */
+
+main {
+  padding-top: 2rem;
+}
+
+section {
+  margin: 2.5rem 0;
+}
+
+.hero {
+  padding: 2rem 0 0.5rem;
+}
+
+.page-head {
+  margin-bottom: 1.5rem;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.section-head a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.section-head a:hover {
+  color: var(--text);
+}
+
+.note {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.empty {
+  color: var(--muted);
+  padding: 2rem 0;
+}
+
+/* ---- Trailer grid & cards ---- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  padding: 0.85rem 1rem 1rem;
+}
+
+.card h3 a {
+  text-decoration: none;
+}
+
+.card h3 a:hover {
+  text-decoration: underline;
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--muted);
+}
+
+.label.accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.label.warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+/* ---- Video player ---- */
+
+.lyt {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 0;
+}
+
+.lyt img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lyt-play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 64px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgb(0 0 0 / 0.7);
+  transition: background 0.15s;
+}
+
+.lyt-play::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 0 10px 17px;
+  border-color: transparent transparent transparent #fff;
+  transform: translateX(2px);
+}
+
+.lyt:hover .lyt-play {
+  background: var(--accent);
+}
+
+.lyt.unplayable {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+.player {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+/* ---- Filters ---- */
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.filter-label {
+  color: var(--muted);
+  font-size: 0.85rem;
+  min-width: 6.5rem;
+}
+
+.chip {
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+}
+
+.chip[aria-pressed='true'] {
+  color: var(--text);
+  background: var(--surface-2);
+  border-color: var(--muted);
+}
+
+[data-hide-platform],
+[data-hide-type] {
+  display: none !important;
+}
+
+/* ---- Events ---- */
+
+.status {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+  background: var(--surface-2);
+  color: var(--muted);
+}
+
+.status-live {
+  background: var(--live);
+  color: #fff;
+}
+
+.status-upcoming {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.spotlight {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius);
+  background: linear-gradient(90deg, var(--accent-soft), var(--surface));
+  border: 1px solid var(--border);
+  text-decoration: none;
+  margin-top: 1.5rem;
+}
+
+.spotlight .status {
+  margin: 0;
+}
+
+.spotlight strong {
+  font-size: 1.1rem;
+}
+
+.spotlight span:last-child {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+.stats {
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.stats strong {
+  color: var(--text);
+}
+
+.countdown {
+  font-size: 1.6rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.event-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.event-list a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+}
+
+.event-list .status {
+  margin: 0;
+}
+
+.event-list span:last-child {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+/* ---- Calendar & releases ---- */
+
+.release-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.release-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  padding: 0.8rem 1rem;
+  background: var(--surface);
+}
+
+.release-list li + li {
+  border-top: 1px solid var(--border);
+}
+
+.release-list .date {
+  min-width: 4.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.release-list .game {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.release-list .game:hover {
+  text-decoration: underline;
+}
+
+.release-list .platforms {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.release-table {
+  width: 100%;
+  border-collapse: collapse;
+  max-width: 520px;
+}
+
+.release-table th,
+.release-table td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.release-table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .site-header nav {
+    gap: 0.9rem;
+    font-size: 0.9rem;
+  }
+  .filter-label {
+    min-width: 100%;
+  }
+}

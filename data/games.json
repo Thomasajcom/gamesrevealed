@@ -1,0 +1,45 @@
+[
+  {
+    "id": "sample-starfall-drift",
+    "slug": "sample-starfall-drift",
+    "name": "Starfall Drift (sample)",
+    "publisher": "Sample Publisher",
+    "platforms": ["ps5", "xbox", "pc"],
+    "genres": ["Racing"],
+    "releases": [
+      { "platform": "ps5", "date": "2027-03-12" },
+      { "platform": "xbox", "date": "2027-03-12", "earlyPlay": "2027-03-09" },
+      { "platform": "pc", "date": "2027-06-04" }
+    ],
+    "dayOne": ["game-pass"],
+    "sample": true
+  },
+  {
+    "id": "sample-hollow-crown",
+    "slug": "sample-hollow-crown",
+    "name": "Hollow Crown (sample)",
+    "publisher": "Sample Studio",
+    "platforms": ["pc", "switch2"],
+    "genres": ["RPG"],
+    "releases": [
+      { "platform": "pc", "date": "2027-02-18", "earlyAccess": true },
+      { "platform": "switch2", "window": "2027" }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sample-ironwake",
+    "slug": "sample-ironwake",
+    "name": "Ironwake (sample)",
+    "publisher": "Sample Publisher",
+    "platforms": ["ps5", "xbox", "pc"],
+    "genres": ["Action"],
+    "releases": [
+      { "platform": "ps5", "window": "Q3 2027" },
+      { "platform": "xbox", "window": "Q3 2027" },
+      { "platform": "pc", "window": "TBA" }
+    ],
+    "dayOne": ["ps-plus"],
+    "sample": true
+  }
+]

@@ -1,0 +1,123 @@
+---
+import FilterBar from '../../components/FilterBar.astro';
+import LiteYouTube from '../../components/LiteYouTube.astro';
+import TrailerCard from '../../components/TrailerCard.astro';
+import Base from '../../layouts/Base.astro';
+import { eventStatus, events, trailersForEvent } from '../../lib/data';
+import { formatDate, STATUS_LABEL } from '../../lib/format';
+import type { ShowEvent } from '../../lib/types';
+
+export function getStaticPaths() {
+  return events.map((event) => ({ params: { slug: event.slug }, props: { event } }));
+}
+
+interface Props {
+  event: ShowEvent;
+}
+const { event } = Astro.props;
+const status = eventStatus(event);
+const list = trailersForEvent(event);
+const premieres = list.filter((t) => t.worldPremiere).length;
+const dated = list.filter((t) => t.type === 'release-date').length;
+---
+
+<Base title={event.name} description={`Every official trailer from ${event.name}, in the order they were shown.`}>
+  <header class="page-head">
+    <span class={`status status-${status}`}>{STATUS_LABEL[status]}</span>
+    <h1>{event.name}</h1>
+    <p class="lead"><time datetime={event.startsAt} data-local>{formatDate(event.startsAt)}</time></p>
+  </header>
+
+  {
+    status === 'upcoming' && (
+      <section>
+        <p class="countdown" data-countdown={event.startsAt} />
+        {event.liveId && (
+          <div class="player">
+            <LiteYouTube id={event.liveId} title={`${event.name} livestream`} />
+          </div>
+        )}
+        {event.confirmed?.length ? (
+          <>
+            <h2>Confirmed to appear</h2>
+            <p>{event.confirmed.join(' · ')}</p>
+          </>
+        ) : null}
+      </section>
+    )
+  }
+
+  {
+    status === 'live' && event.liveId && (
+      <section class="player">
+        <LiteYouTube id={event.liveId} title={`${event.name} livestream`} />
+      </section>
+    )
+  }
+
+  {
+    list.length > 0 ? (
+      <section>
+        <p class="stats">
+          <strong>{list.length}</strong> trailers · <strong>{premieres}</strong> world premieres · <strong>{dated}</strong>{' '}
+          release dates
+        </p>
+        <div class="filters">
+          <FilterBar
+            name="type"
+            mode="single"
+            label="Show"
+            options={[
+              { value: '', label: 'Everything' },
+              { value: 'premiere', label: 'World premieres' },
+              { value: 'release-date', label: 'Release dates' },
+              { value: 'gameplay', label: 'Gameplay' },
+            ]}
+          />
+        </div>
+        <div class="grid">
+          {list.map((t, i) => (
+            <TrailerCard trailer={t} index={i + 1} />
+          ))}
+        </div>
+      </section>
+    ) : (
+      status !== 'upcoming' && <p class="empty">Trailers appear here as they go up on official channels.</p>
+    )
+  }
+
+  {
+    status === 'ended' && event.recordingId && (
+      <section>
+        <h2>Full show</h2>
+        <div class="player">
+          <LiteYouTube id={event.recordingId} title={`${event.name}: full show`} />
+        </div>
+      </section>
+    )
+  }
+</Base>
+
+<script>
+  for (const el of document.querySelectorAll<HTMLTimeElement>('time[data-local]')) {
+    el.textContent = new Date(el.dateTime).toLocaleString(undefined, { dateStyle: 'long', timeStyle: 'short' });
+  }
+
+  for (const el of document.querySelectorAll<HTMLElement>('[data-countdown]')) {
+    const start = Date.parse(el.dataset.countdown!);
+    const tick = () => {
+      const ms = start - Date.now();
+      if (ms <= 0) {
+        el.textContent = 'Starting now';
+        return;
+      }
+      const d = Math.floor(ms / 864e5);
+      const h = Math.floor((ms % 864e5) / 36e5);
+      const m = Math.floor((ms % 36e5) / 6e4);
+      const s = Math.floor((ms % 6e4) / 1e3);
+      el.textContent = `Starts in ${d}d ${h}h ${m}m ${s}s`;
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
+</script>

@@ -1,0 +1,129 @@
+import channelsJson from '../../data/channels.json';
+import eventsJson from '../../data/events.json';
+import gamesJson from '../../data/games.json';
+import trailersJson from '../../data/trailers.json';
+import type {
+  Channel,
+  ChannelKind,
+  Copy,
+  CopyStatus,
+  EventStatus,
+  Game,
+  Platform,
+  ShowEvent,
+  Trailer,
+} from './types';
+
+const HOUR = 3600e3;
+const time = (iso: string) => Date.parse(iso);
+
+export const channels = channelsJson as unknown as Channel[];
+export const games = gamesJson as unknown as Game[];
+export const trailers = (trailersJson as unknown as Trailer[])
+  .slice()
+  .sort((a, b) => time(b.publishedAt) - time(a.publishedAt));
+export const events = (eventsJson as unknown as ShowEvent[])
+  .slice()
+  .sort((a, b) => time(b.startsAt) - time(a.startsAt));
+
+const channelMap = new Map(channels.map((c) => [c.id, c]));
+const gameMap = new Map(games.map((g) => [g.id, g]));
+
+export const channelById = (id: string) => channelMap.get(id);
+export const gameById = (id: string | null) => (id ? gameMap.get(id) : undefined);
+
+// ---- Trailers and copies -------------------------------------------------
+
+const COPY_PRIORITY: Record<ChannelKind, number> = { publisher: 0, platform: 1, showcase: 2, media: 3 };
+const PLAYABLE: CopyStatus[] = ['unchecked', 'ok'];
+const kindOf = (c: Copy) => channelById(c.channelId)?.kind ?? 'media';
+
+/** The copy to show: publisher, then platform holder, then showcase, then media; earliest first within each. */
+export function bestCopy(t: Trailer): Copy | undefined {
+  return t.copies
+    .filter((c) => PLAYABLE.includes(c.status))
+    .sort((a, b) => COPY_PRIORITY[kindOf(a)] - COPY_PRIORITY[kindOf(b)] || time(a.publishedAt) - time(b.publishedAt))[0];
+}
+
+/** Any copy, playable or not, for the "Watch on YouTube" fallback. */
+export const anyCopy = (t: Trailer) => bestCopy(t) ?? t.copies[0];
+
+/** Title without channel decoration: drops "| PS5 Games" and "from The Game Awards 2026". */
+export function cleanTitle(title: string): string {
+  return title
+    .split(/\s[|｜]\s/)[0]
+    .replace(/\s+from the game awards \d{4}$/i, '')
+    .trim();
+}
+
+export const displayTitle = (t: Trailer) => cleanTitle(bestCopy(t)?.title ?? t.title);
+
+/** The media channel a trailer premiered on, while no official copy exists yet. */
+export function premieredOn(t: Trailer): Channel | undefined {
+  const c = bestCopy(t);
+  const ch = c && channelById(c.channelId);
+  return ch?.kind === 'media' ? ch : undefined;
+}
+
+export const trailerPlatforms = (t: Trailer): Platform[] => gameById(t.gameId)?.platforms ?? [];
+
+export const firstSeen = (t: Trailer) => Math.min(...t.copies.map((c) => time(c.publishedAt)));
+
+export const trailersForGame = (g: Game) => trailers.filter((t) => t.gameId === g.id);
+
+// ---- Events ----------------------------------------------------------------
+
+export function eventStatus(e: ShowEvent, now = Date.now()): EventStatus {
+  const start = time(e.startsAt);
+  const end = e.endsAt ? time(e.endsAt) : start + 6 * HOUR;
+  if (now < start) return 'upcoming';
+  return now < end ? 'live' : 'ended';
+}
+
+/** Trailers shown at an event, in the order they went up (a stand-in for the order shown). */
+export function trailersForEvent(e: ShowEvent): Trailer[] {
+  const start = time(e.startsAt);
+  const match = e.titleMatch?.toLowerCase();
+  const onShowChannel = (c: Copy) =>
+    c.channelId === e.channelId && time(c.publishedAt) >= start && time(c.publishedAt) <= start + 24 * HOUR;
+
+  return trailers
+    .filter(
+      (t) =>
+        t.eventId === e.slug ||
+        t.copies.some((c) => (match && (c.title ?? t.title).toLowerCase().includes(match)) || onShowChannel(c)),
+    )
+    .sort((a, b) => firstSeen(a) - firstSeen(b));
+}
+
+// ---- Calendar --------------------------------------------------------------
+
+export interface CalendarEntry {
+  game: Game;
+  date: string;
+  platforms: Platform[];
+  earlyAccess: boolean;
+  /** Deluxe-edition early play start, when there is one. */
+  earlyPlay?: string;
+}
+
+/** Exact release dates from today on, one entry per game and date, platforms sharing a date grouped. */
+export function calendarEntries(today = new Date().toISOString().slice(0, 10)): CalendarEntry[] {
+  const entries: CalendarEntry[] = [];
+  for (const game of games) {
+    const byDate = new Map<string, CalendarEntry>();
+    for (const r of game.releases) {
+      if (!r.date || r.date < today) continue;
+      const entry = byDate.get(r.date) ?? { game, date: r.date, platforms: [], earlyAccess: false };
+      entry.platforms.push(r.platform);
+      entry.earlyAccess ||= Boolean(r.earlyAccess);
+      entry.earlyPlay ??= r.earlyPlay;
+      byDate.set(r.date, entry);
+    }
+    entries.push(...byDate.values());
+  }
+  return entries.sort((a, b) => a.date.localeCompare(b.date));
+}
+
+/** Games with at least one platform that has no exact date yet. */
+export const comingEventually = () => games.filter((g) => g.releases.some((r) => !r.date));

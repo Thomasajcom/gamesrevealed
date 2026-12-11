@@ -1,0 +1,63 @@
+---
+import TrailerCard from '../components/TrailerCard.astro';
+import Base from '../layouts/Base.astro';
+import { calendarEntries, eventStatus, events, trailers, trailersForEvent } from '../lib/data';
+import { formatDate, PLATFORM_LABEL, STATUS_LABEL } from '../lib/format';
+import { SITE } from '../lib/site';
+import { href } from '../lib/url';
+
+const RECENT = 14 * 864e5;
+// Spotlight the next or live event, or one that ended in the last two weeks.
+const spotlight =
+  events.find((e) => eventStatus(e) === 'live') ??
+  events.find((e) => eventStatus(e) === 'ended' && Date.now() - Date.parse(e.startsAt) < RECENT) ??
+  [...events].reverse().find((e) => eventStatus(e) === 'upcoming');
+const latest = trailers.slice(0, 8);
+const comingUp = calendarEntries().slice(0, 5);
+---
+
+<Base>
+  <section class="hero">
+    <h1>Every official game trailer.<br />Nothing else.</h1>
+    <p class="lead">{SITE.tagline}</p>
+    {
+      spotlight && (
+        <a class="spotlight" href={href(`events/${spotlight.slug}`)}>
+          <span class={`status status-${eventStatus(spotlight)}`}>{STATUS_LABEL[eventStatus(spotlight)]}</span>
+          <strong>{spotlight.name}</strong>
+          <span>{trailersForEvent(spotlight).length} trailers →</span>
+        </a>
+      )
+    }
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h2>Latest trailers</h2>
+      <a href={href('reveals')}>See all →</a>
+    </div>
+    <div class="grid">{latest.map((t) => <TrailerCard trailer={t} />)}</div>
+  </section>
+
+  {
+    comingUp.length > 0 && (
+      <section>
+        <div class="section-head">
+          <h2>Coming up</h2>
+          <a href={href('calendar')}>Calendar →</a>
+        </div>
+        <ul class="release-list">
+          {comingUp.map((e) => (
+            <li>
+              <span class="date">{formatDate(e.date)}</span>
+              <a class="game" href={href(`games/${e.game.slug}`)}>
+                {e.game.name}
+              </a>
+              <span class="platforms">{e.platforms.map((p) => PLATFORM_LABEL[p]).join(', ')}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Base>

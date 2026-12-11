@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import { eventStatus, events, trailersForEvent } from '../../lib/data';
+import { formatDate, STATUS_LABEL } from '../../lib/format';
+import { href } from '../../lib/url';
+
+const upcoming = events.filter((e) => eventStatus(e) !== 'ended').reverse();
+const past = events.filter((e) => eventStatus(e) === 'ended');
+---
+
+<Base title="Events" description="Every game showcase on one page each: The Game Awards, Summer Game Fest, Nintendo Directs, State of Play and more.">
+  <header class="page-head">
+    <h1>Events</h1>
+    <p class="lead">One page per showcase, filled live as the trailers go up.</p>
+  </header>
+
+  <section>
+    <h2>Live and upcoming</h2>
+    {
+      upcoming.length ? (
+        <ul class="event-list">
+          {upcoming.map((e) => (
+            <li>
+              <a href={href(`events/${e.slug}`)}>
+                <span class={`status status-${eventStatus(e)}`}>{STATUS_LABEL[eventStatus(e)]}</span>
+                <strong>{e.name}</strong>
+                <span>{formatDate(e.startsAt)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="empty">The next showcases are added as soon as they are announced.</p>
+      )
+    }
+  </section>
+
+  <section>
+    <h2>Past events</h2>
+    <ul class="event-list">
+      {
+        past.map((e) => (
+          <li>
+            <a href={href(`events/${e.slug}`)}>
+              <strong>{e.name}</strong>
+              <span>
+                {formatDate(e.startsAt)} · {trailersForEvent(e).length} trailers
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</Base>

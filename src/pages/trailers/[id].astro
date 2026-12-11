@@ -1,0 +1,80 @@
+---
+import LiteYouTube from '../../components/LiteYouTube.astro';
+import Base from '../../layouts/Base.astro';
+import { anyCopy, bestCopy, channelById, cleanTitle, displayTitle, gameById, premieredOn, trailers } from '../../lib/data';
+import { formatDate, TYPE_LABEL } from '../../lib/format';
+import type { Trailer } from '../../lib/types';
+import { href } from '../../lib/url';
+
+// One page per trailer. Its URL uses the trailer's own id, which never changes,
+// so links shared on event night keep working when a better copy takes over.
+export function getStaticPaths() {
+  return trailers.map((trailer) => ({ params: { id: trailer.id }, props: { trailer } }));
+}
+
+interface Props {
+  trailer: Trailer;
+}
+const { trailer } = Astro.props;
+const copy = bestCopy(trailer);
+const channel = copy ? channelById(copy.channelId) : undefined;
+const game = gameById(trailer.gameId);
+const media = premieredOn(trailer);
+const title = displayTitle(trailer);
+const others = trailer.copies.filter((c) => c !== copy);
+---
+
+<Base title={title} description={`Watch the official ${title}.`}>
+  <div class="player">
+    {
+      copy ? (
+        <LiteYouTube id={copy.youtubeId} title={title} />
+      ) : (
+        <a class="lyt unplayable" href={`https://www.youtube.com/watch?v=${anyCopy(trailer).youtubeId}`}>
+          Watch on YouTube
+        </a>
+      )
+    }
+  </div>
+
+  <header class="page-head" style="margin-top: 1.5rem">
+    <div class="labels">
+      {trailer.worldPremiere && <span class="label accent">World premiere</span>}
+      <span class="label">{TYPE_LABEL[trailer.type]}</span>
+      {media && <span class="label warn">Premiered on {media.name}</span>}
+    </div>
+    <h1>{title}</h1>
+    <p class="lead">
+      {game && <a href={href(`games/${game.slug}`)}>{game.name}</a>}
+      {game && ' · '}
+      {channel?.name} · {formatDate(trailer.publishedAt)}
+    </p>
+  </header>
+
+  {
+    media && (
+      <p class="note">
+        This trailer premiered on {media.name}. It switches to the publisher's own upload as soon as one appears.
+      </p>
+    )
+  }
+
+  {
+    others.length > 0 && (
+      <section>
+        <h2>Other official uploads</h2>
+        <ul>
+          {others.map((c) => (
+            <li>
+              <a href={`https://www.youtube.com/watch?v=${c.youtubeId}`}>{cleanTitle(c.title ?? trailer.title)}</a>
+              <span class="muted">
+                {' '}
+                · {channelById(c.channelId)?.name} · {formatDate(c.publishedAt)}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Base>

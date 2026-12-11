@@ -1,0 +1,26 @@
+[
+  { "id": "playstation", "name": "PlayStation", "youtubeChannelId": "UC-2Y8dQb0S6DtpxNgAKoJKA", "kind": "platform" },
+  { "id": "xbox", "name": "Xbox", "youtubeChannelId": "UCjBp_7RuDBUYbd1LegWEJ8g", "kind": "platform" },
+  { "id": "nintendo-america", "name": "Nintendo of America", "youtubeChannelId": "UCGIY_O-8vW4rfX98KlMkvRg", "kind": "platform" },
+  { "id": "steam", "name": "Steam", "youtubeChannelId": "UChmZ6QbxgHlmX3ISIHxIpQQ", "kind": "platform" },
+
+  { "id": "electronic-arts", "name": "Electronic Arts", "youtubeChannelId": "UCIHBybdoneVVpaQK7xMz1ww", "kind": "publisher" },
+  { "id": "ubisoft", "name": "Ubisoft", "youtubeChannelId": "UC0KU8F9jJqSLS11LRXvFWmg", "kind": "publisher" },
+  { "id": "capcom-usa", "name": "Capcom USA", "youtubeChannelId": "UCW7h-1mymnJ96akzjrmiIgA", "kind": "publisher" },
+  { "id": "bandai-namco-america", "name": "Bandai Namco Entertainment America", "youtubeChannelId": "UC_ntXHv-XdKCD7CPynVvnQw", "kind": "publisher" },
+  { "id": "square-enix", "name": "Square Enix", "youtubeChannelId": "UCA5SLTAVA6unn1M-6lbo1NA", "kind": "publisher" },
+  { "id": "sega", "name": "SEGA", "youtubeChannelId": "UCVkqs_Q88BDmyaWwjYJ8_Ig", "kind": "publisher" },
+  { "id": "bethesda", "name": "Bethesda Softworks", "youtubeChannelId": "UCvZHe-SP3xC7DdOk4Ri8QBw", "kind": "publisher" },
+  { "id": "2k", "name": "2K", "youtubeChannelId": "UC0SBn2zaskenN1hl_PCtQWw", "kind": "publisher" },
+  { "id": "rockstar", "name": "Rockstar Games", "youtubeChannelId": "UC6VcWc1rAoWdBCM0JxrRQ3A", "kind": "publisher" },
+  { "id": "wb-games", "name": "Warner Bros. Games", "youtubeChannelId": "UCHqAOjD1bj-PvtPcK8qDFMQ", "kind": "publisher" },
+  { "id": "devolver", "name": "Devolver Digital", "youtubeChannelId": "UCSc6s-ZJXKlSQr51dsox34g", "kind": "publisher" },
+
+  { "id": "the-game-awards", "name": "The Game Awards", "youtubeChannelId": "UCqDS7KWjAPKv-7ZSlro9OiQ", "kind": "showcase" },
+  { "id": "future-games-show", "name": "Future Games Show", "youtubeChannelId": "UCYyyaFiIqyIkye9JwYGJYGA", "kind": "showcase" },
+  { "id": "day-of-the-devs", "name": "Day of the Devs", "youtubeChannelId": "UCfJL30VNmfSjNIWZIxeYQUg", "kind": "showcase" },
+
+  { "id": "ign", "name": "IGN", "youtubeChannelId": "UCKy1dAqELo0zrOtPkf0eTMw", "kind": "media" },
+  { "id": "gamespot", "name": "GameSpot", "youtubeChannelId": "UCbu2SsF-Or3Rsn3NxqODImw", "kind": "media" },
+  { "id": "pc-gamer", "name": "PC Gamer", "youtubeChannelId": "UCgaPRP68bbyHnfkPhWWBrNw", "kind": "media" }
+]

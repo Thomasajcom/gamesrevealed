@@ -1,0 +1,62 @@
+---
+import TrailerCard from '../../components/TrailerCard.astro';
+import Base from '../../layouts/Base.astro';
+import { games, trailersForGame } from '../../lib/data';
+import { formatRelease, PLATFORM_LABEL, SUBSCRIPTION_LABEL } from '../../lib/format';
+import type { Game } from '../../lib/types';
+
+export function getStaticPaths() {
+  return games.map((game) => ({ params: { slug: game.slug }, props: { game } }));
+}
+
+interface Props {
+  game: Game;
+}
+const { game } = Astro.props;
+const list = trailersForGame(game);
+---
+
+<Base title={game.name} description={`Official trailers and release dates for ${game.name}.`}>
+  <header class="page-head">
+    <h1>{game.name}</h1>
+    <p class="lead">{[game.publisher, ...(game.genres ?? [])].filter(Boolean).join(' · ')}</p>
+  </header>
+
+  {game.sample && <p class="note">This is a sample game, here to show the layout.</p>}
+
+  <section>
+    <h2>Release dates</h2>
+    <table class="release-table">
+      <thead>
+        <tr><th>Platform</th><th>Release</th></tr>
+      </thead>
+      <tbody>
+        {
+          game.releases.map((r) => (
+            <tr>
+              <td>{PLATFORM_LABEL[r.platform]}</td>
+              <td>
+                {formatRelease(r)}
+                {r.earlyAccess && ' (early access)'}
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+    {
+      game.dayOne?.length ? (
+        <div class="labels" style="margin-top: 1rem">
+          {game.dayOne.map((s) => (
+            <span class="label accent">{SUBSCRIPTION_LABEL[s]}</span>
+          ))}
+        </div>
+      ) : null
+    }
+  </section>
+
+  <section>
+    <h2>Trailers</h2>
+    {list.length ? <div class="grid">{list.map((t) => <TrailerCard trailer={t} />)}</div> : <p class="empty">No trailers yet.</p>}
+  </section>
+</Base>
