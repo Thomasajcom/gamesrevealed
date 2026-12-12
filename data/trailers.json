@@ -1,5 +1,140 @@
 [
   {
+    "id": "aiCXIZ5u-2o",
+    "title": "Halo: Campaign Evolved | Firefight Update Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T19:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "aiCXIZ5u-2o",
+        "channelId": "xbox",
+        "title": "Halo: Campaign Evolved | Firefight Update Trailer",
+        "publishedAt": "2026-12-12T19:00:12+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "r4hGJRSq5oo",
+        "channelId": "ign",
+        "title": "Halo: Campaign Evolved - Official Firefight Update Trailer",
+        "publishedAt": "2026-12-12T19:37:57+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "A2irdPhMUxQ",
+    "title": "Halo: Campaign Evolved - Firefight Update Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T18:45:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "A2irdPhMUxQ",
+        "channelId": "playstation",
+        "title": "Halo: Campaign Evolved - Firefight Update Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-12T18:45:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "y5R8AwlhW3g",
+    "title": "Palworld - Official 'Tower Bosses Will Soon Be By Your Side' Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T15:25:03+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "y5R8AwlhW3g",
+        "channelId": "ign",
+        "title": "Palworld - Official 'Tower Bosses Will Soon Be By Your Side' Trailer",
+        "publishedAt": "2026-12-12T15:25:03+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "EMy3_dPvKus",
+    "title": "Fortnite x Sony Pictures Animation - Winterfest 2026 Cinematic Trailer | PS5 & PS4 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T15:00:07+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "EMy3_dPvKus",
+        "channelId": "playstation",
+        "title": "Fortnite x Sony Pictures Animation - Winterfest 2026 Cinematic Trailer | PS5 & PS4 Games",
+        "publishedAt": "2026-12-12T15:00:07+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "zzV40sGybFI",
+    "title": "Fortnite - Official Winterfest 2026 Cinematic Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T14:40:26+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "zzV40sGybFI",
+        "channelId": "ign",
+        "title": "Fortnite - Official Winterfest 2026 Cinematic Trailer",
+        "publishedAt": "2026-12-12T14:40:26+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "aIUBZ6_AIZA",
+    "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Story Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T11:30:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "aIUBZ6_AIZA",
+        "channelId": "playstation",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Story Trailer | PS5 Games",
+        "publishedAt": "2026-12-12T11:30:12+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "ZZPt34BFNOQ",
+        "channelId": "bandai-namco-america",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy | Story Trailer",
+        "publishedAt": "2026-12-12T11:30:27+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "FcEc58KJBBk",
+        "channelId": "ign",
+        "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Official Story Trailer",
+        "publishedAt": "2026-12-12T16:27:39+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "T4Fh6bnPTuQ",
     "title": "It Takes Another Two - Teaser Trailer | PS5 Games",
     "type": "trailer",
@@ -318,6 +453,13 @@
         "channelId": "playstation",
         "title": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer | PS5 & PS4 Games",
         "publishedAt": "2026-12-11T16:00:15+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "K3OarrlPkSc",
+        "channelId": "nintendo-america",
+        "title": "Hollow Knight: Silksong – Sea of Sorrow Launch Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-11T22:00:17+00:00",
         "status": "unchecked"
       }
     ]
