@@ -1,5 +1,43 @@
 [
   {
+    "id": "T4Fh6bnPTuQ",
+    "title": "It Takes Another Two - Teaser Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T02:15:16+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "T4Fh6bnPTuQ",
+        "channelId": "playstation",
+        "title": "It Takes Another Two - Teaser Trailer | PS5 Games",
+        "publishedAt": "2026-12-12T02:15:16+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "6JNKH7Ai_Xw",
+    "title": "Marvel Rivals - Dracula: Lord of Darkness Character Reveal Trailer | PS5 Games",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-12T01:17:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6JNKH7Ai_Xw",
+        "channelId": "playstation",
+        "title": "Marvel Rivals - Dracula: Lord of Darkness Character Reveal Trailer | PS5 Games",
+        "publishedAt": "2026-12-12T01:17:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "GoHzK6l2Cuc",
     "title": "ARK: Dragontopia - Launch Trailer | PS5 Games",
     "type": "launch",
@@ -1022,6 +1060,13 @@
         "channelId": "playstation",
         "title": "Final Fantasy VII Revelation - Battle for the Planet Trailer | PS5 Games",
         "publishedAt": "2026-12-11T04:18:10+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "GPMuxakXq8U",
+        "channelId": "xbox",
+        "title": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
+        "publishedAt": "2026-12-12T02:24:30+00:00",
         "status": "unchecked"
       }
     ]
