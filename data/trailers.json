@@ -1,5 +1,100 @@
 [
   {
+    "id": "iGXOvzJ_lPg",
+    "title": "They Are Here: Alien Abduction Horror - Release Date Announcement Trailer | PS5 Games",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T17:15:20+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "iGXOvzJ_lPg",
+        "channelId": "playstation",
+        "title": "They Are Here: Alien Abduction Horror - Release Date Announcement Trailer | PS5 Games",
+        "publishedAt": "2026-12-14T17:15:20+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "EHatUuqKewk",
+    "title": "Overwatch – Hudson Gameplay Trailer – Nintendo Switch 2",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T17:00:10+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "EHatUuqKewk",
+        "channelId": "nintendo-america",
+        "title": "Overwatch – Hudson Gameplay Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-14T17:00:10+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ueYDBKHQXx4",
+    "title": "Stardust: Wish of Witch - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T15:15:04+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ueYDBKHQXx4",
+        "channelId": "playstation",
+        "title": "Stardust: Wish of Witch - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-14T15:15:04+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "GPA9f_79YkY",
+    "title": "Fortnite Reload x Avengers: Doomsday - Official Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T14:44:41+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "GPA9f_79YkY",
+        "channelId": "ign",
+        "title": "Fortnite Reload x Avengers: Doomsday - Official Trailer",
+        "publishedAt": "2026-12-14T14:44:41+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "HzIMwM8nJBw",
+    "title": "Dome Keeper - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T14:00:04+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "HzIMwM8nJBw",
+        "channelId": "playstation",
+        "title": "Dome Keeper - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-14T14:00:04+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "-RTp3hM5XrA",
     "title": "Evil Dead: Welcome Home - Official Reveal Trailer | Upload VR Showcase 2026",
     "type": "reveal",
