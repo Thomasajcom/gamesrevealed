@@ -1,5 +1,43 @@
 [
   {
+    "id": "-RTp3hM5XrA",
+    "title": "Evil Dead: Welcome Home - Official Reveal Trailer | Upload VR Showcase 2026",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-13T20:33:42+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "-RTp3hM5XrA",
+        "channelId": "ign",
+        "title": "Evil Dead: Welcome Home - Official Reveal Trailer | Upload VR Showcase 2026",
+        "publishedAt": "2026-12-13T20:33:42+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Hvn5UytSA8U",
+    "title": "Fortnite Reload - Official Doctor Doom + Avengers: Doomsday Sneak Peek Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-13T19:18:05+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Hvn5UytSA8U",
+        "channelId": "ign",
+        "title": "Fortnite Reload - Official Doctor Doom + Avengers: Doomsday Sneak Peek Trailer",
+        "publishedAt": "2026-12-13T19:18:05+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "aiCXIZ5u-2o",
     "title": "Halo: Campaign Evolved | Firefight Update Trailer",
     "type": "trailer",
