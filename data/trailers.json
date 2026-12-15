@@ -1,5 +1,214 @@
 [
   {
+    "id": "UWzN4_ZZP_o",
+    "title": "Cast n Chill - Release Date Trailer | PS5 Games",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T13:00:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "UWzN4_ZZP_o",
+        "channelId": "playstation",
+        "title": "Cast n Chill - Release Date Trailer | PS5 Games",
+        "publishedAt": "2026-12-15T13:00:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "VMVTsG2BSrQ",
+    "title": "Warriors of the Nile 2 | XBOX Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T08:00:13+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "VMVTsG2BSrQ",
+        "channelId": "xbox",
+        "title": "Warriors of the Nile 2 | XBOX Launch Trailer",
+        "publishedAt": "2026-12-15T08:00:13+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "1OnPDEvr_pY",
+    "title": "The War of the Worlds: Siberia - Official 'They Arrived' Story Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T03:00:01+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "1OnPDEvr_pY",
+        "channelId": "ign",
+        "title": "The War of the Worlds: Siberia - Official 'They Arrived' Story Trailer",
+        "publishedAt": "2026-12-15T03:00:01+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "JQj8fTp149Q",
+    "title": "Willow's Trail - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T02:00:23+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "JQj8fTp149Q",
+        "channelId": "ign",
+        "title": "Willow's Trail - Official Announcement Trailer",
+        "publishedAt": "2026-12-15T02:00:23+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ruXArpzrjW4",
+    "title": "Where Winds Meet: Beyond - Official Jiangnan Expansion Reveal Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T01:00:35+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ruXArpzrjW4",
+        "channelId": "ign",
+        "title": "Where Winds Meet: Beyond - Official Jiangnan Expansion Reveal Trailer",
+        "publishedAt": "2026-12-15T01:00:35+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "9n0XTYudafQ",
+    "title": "John Carpenter's Toxic Commando - Official Cataclysm Update Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T00:00:07+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "9n0XTYudafQ",
+        "channelId": "ign",
+        "title": "John Carpenter's Toxic Commando - Official Cataclysm Update Launch Trailer",
+        "publishedAt": "2026-12-15T00:00:07+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "xjf95S_rj7k",
+    "title": "Split Brain Samsara - Official Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T23:00:37+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "xjf95S_rj7k",
+        "channelId": "ign",
+        "title": "Split Brain Samsara - Official Launch Trailer",
+        "publishedAt": "2026-12-14T23:00:37+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "QQZ_dX5oFe4",
+    "title": "Titanic Escape Simulator - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T21:00:22+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "QQZ_dX5oFe4",
+        "channelId": "playstation",
+        "title": "Titanic Escape Simulator - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-14T21:00:22+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "DZQpn1irTkY",
+    "title": "Fornite - Doomsday x Fortnite Reload Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T20:30:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "DZQpn1irTkY",
+        "channelId": "playstation",
+        "title": "Fornite - Doomsday x Fortnite Reload Trailer | PS5 Games",
+        "publishedAt": "2026-12-14T20:30:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "xD8fqsy8718",
+    "title": "Doomsday x Fortnite Reload | Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T20:15:11+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "xD8fqsy8718",
+        "channelId": "xbox",
+        "title": "Doomsday x Fortnite Reload | Trailer",
+        "publishedAt": "2026-12-14T20:15:11+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "8nmi57pga7k",
+    "title": "Frostpunk 2 -The Surge Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-14T18:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "8nmi57pga7k",
+        "channelId": "playstation",
+        "title": "Frostpunk 2 -The Surge Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-14T18:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "iGXOvzJ_lPg",
     "title": "They Are Here: Alien Abduction Horror - Release Date Announcement Trailer | PS5 Games",
     "type": "release-date",
