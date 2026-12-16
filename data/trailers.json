@@ -1,5 +1,228 @@
 [
   {
+    "id": "7iblWufbAPI",
+    "title": "Armatus - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T17:00:02+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "7iblWufbAPI",
+        "channelId": "playstation",
+        "title": "Armatus - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-16T17:00:02+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "harPcXOrScc",
+        "channelId": "xbox",
+        "title": "Armatus - Launch Trailer",
+        "publishedAt": "2026-12-16T17:00:01+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "SiCD3Q-eJnk",
+    "title": "Squadron 42 | Official Release Date Reveal Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T16:29:21+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "SiCD3Q-eJnk",
+        "channelId": "gamespot",
+        "title": "Squadron 42 | Official Release Date Reveal Trailer",
+        "publishedAt": "2026-12-16T16:29:21+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ISg0TwehmfM",
+    "title": "Warhammer 40,000: Dark Heresy - Official Touma Ortos Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T16:13:27+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ISg0TwehmfM",
+        "channelId": "ign",
+        "title": "Warhammer 40,000: Dark Heresy - Official Touma Ortos Trailer",
+        "publishedAt": "2026-12-16T16:13:27+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "p9BF8Tq3sx4",
+    "title": "Rideshare \"Stimulator\" - Stimulation Depth Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T16:00:34+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "p9BF8Tq3sx4",
+        "channelId": "playstation",
+        "title": "Rideshare \"Stimulator\" - Stimulation Depth Trailer | PS5 Games",
+        "publishedAt": "2026-12-16T16:00:34+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "hksoVax9mgU",
+        "channelId": "xbox",
+        "title": "Rideshare \"Stimulator\" - Stimulation Depth Trailer",
+        "publishedAt": "2026-12-16T16:00:05+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "TP9fHN5BtgY",
+    "title": "Injustice 3 | Official Reveal Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T15:56:43+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "TP9fHN5BtgY",
+        "channelId": "xbox",
+        "title": "Injustice 3 | Official Reveal Trailer",
+        "publishedAt": "2026-12-16T15:56:43+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "8wonJxyZZVw",
+    "title": "Where Winds Meet: Beyond - Jiangnan Expansion Gameplay Trailer | PS5 Games",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T15:00:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "8wonJxyZZVw",
+        "channelId": "playstation",
+        "title": "Where Winds Meet: Beyond - Jiangnan Expansion Gameplay Trailer | PS5 Games",
+        "publishedAt": "2026-12-16T15:00:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "O00C1F-fo-o",
+    "title": "Police Simulator | Faremont City's Most Wanted Views Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T15:00:03+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "O00C1F-fo-o",
+        "channelId": "xbox",
+        "title": "Police Simulator | Faremont City's Most Wanted Views Trailer",
+        "publishedAt": "2026-12-16T15:00:03+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "H-JrakNn5pE",
+    "title": "Miniopolis - Official Demo Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T14:58:26+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "H-JrakNn5pE",
+        "channelId": "ign",
+        "title": "Miniopolis - Official Demo Launch Trailer",
+        "publishedAt": "2026-12-16T14:58:26+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "2dH9Vn0JyG8",
+    "title": "DokeV - Official Development Update 2026 Gameplay Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T14:34:49+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "2dH9Vn0JyG8",
+        "channelId": "ign",
+        "title": "DokeV - Official Development Update 2026 Gameplay Trailer",
+        "publishedAt": "2026-12-16T14:34:49+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "puY2DY96tmQ",
+    "title": "ReVamp - Announcement Trailer | PS5 Games",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T14:00:04+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "puY2DY96tmQ",
+        "channelId": "playstation",
+        "title": "ReVamp - Announcement Trailer | PS5 Games",
+        "publishedAt": "2026-12-16T14:00:04+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "TiboI5B631s",
+    "title": "Huntdown: Overtime - Official Loadout Update Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T13:00:37+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "TiboI5B631s",
+        "channelId": "ign",
+        "title": "Huntdown: Overtime - Official Loadout Update Trailer",
+        "publishedAt": "2026-12-16T13:00:37+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "Q8gGW1Z5DGQ",
     "title": "The Game Awards 2026: NAKWON: The Last Stand Trailer",
     "type": "trailer",
@@ -110,6 +333,39 @@
         "title": "Monster Jam Mania - Official Announcement Trailer",
         "publishedAt": "2026-12-15T19:00:02+00:00",
         "status": "unchecked"
+      },
+      {
+        "youtubeId": "QWeSB4uojvQ",
+        "channelId": "playstation",
+        "title": "Monster Jam Mania - Announcement Trailer | PS5 Games",
+        "publishedAt": "2026-12-15T16:00:15+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "n0EvBeANmpQ",
+        "channelId": "xbox",
+        "title": "Monster Jam Mania™ – Announcement Trailer",
+        "publishedAt": "2026-12-16T14:37:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "KkJ7-I_JqGc",
+    "title": "Fortnite – Winterfest Trailer – Nintendo Switch 2",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T18:00:37+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "KkJ7-I_JqGc",
+        "channelId": "nintendo-america",
+        "title": "Fortnite – Winterfest Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-15T18:00:37+00:00",
+        "status": "unchecked"
       }
     ]
   },
@@ -128,6 +384,139 @@
         "channelId": "xbox",
         "title": "Warhounds XBOX Release Date Announcement Trailer",
         "publishedAt": "2026-12-15T17:00:33+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ONIX1CK4VK0",
+    "title": "Mistkeeper - Launch Trailer | PS5 & PS4 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T17:00:02+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ONIX1CK4VK0",
+        "channelId": "playstation",
+        "title": "Mistkeeper - Launch Trailer | PS5 & PS4 Games",
+        "publishedAt": "2026-12-15T17:00:02+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "DLJDeut1xcQ",
+    "title": "The Division 2: Polar Light Event Teaser",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T16:00:24+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "DLJDeut1xcQ",
+        "channelId": "ubisoft",
+        "title": "The Division 2: Polar Light Event Teaser",
+        "publishedAt": "2026-12-15T16:00:24+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "P-FxXvDfKsI",
+    "title": "Arisen Force: Vonimir – Gameplay Trailer | PS5 Games",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T15:00:25+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "P-FxXvDfKsI",
+        "channelId": "playstation",
+        "title": "Arisen Force: Vonimir – Gameplay Trailer | PS5 Games",
+        "publishedAt": "2026-12-15T15:00:25+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "BKN3SEExQes",
+    "title": "Human Fall Flat - Viking + 10th Anniversary Launch Trailer | PS5 & PS4 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T14:45:27+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "BKN3SEExQes",
+        "channelId": "playstation",
+        "title": "Human Fall Flat - Viking + 10th Anniversary Launch Trailer | PS5 & PS4 Games",
+        "publishedAt": "2026-12-15T14:45:27+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "3QrgGXVG_KA",
+    "title": "WheelMates - Release Date Trailer | PS5 Games",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T14:15:09+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "3QrgGXVG_KA",
+        "channelId": "playstation",
+        "title": "WheelMates - Release Date Trailer | PS5 Games",
+        "publishedAt": "2026-12-15T14:15:09+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "VoWKhI5LLQ4",
+    "title": "Reanimal - Red Flags DLC Release Trailer | PS5 Games",
+    "type": "dlc",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T14:00:15+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "VoWKhI5LLQ4",
+        "channelId": "playstation",
+        "title": "Reanimal - Red Flags DLC Release Trailer | PS5 Games",
+        "publishedAt": "2026-12-15T14:00:15+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "BNmEZx-36k4",
+    "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T14:00:11+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "BNmEZx-36k4",
+        "channelId": "playstation",
+        "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-15T14:00:11+00:00",
         "status": "unchecked"
       }
     ]
@@ -432,6 +821,13 @@
         "channelId": "playstation",
         "title": "Dome Keeper - Launch Trailer | PS5 Games",
         "publishedAt": "2026-12-14T14:00:04+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "bLT7F8bw6us",
+        "channelId": "nintendo-america",
+        "title": "Dome Keeper – Launch Trailer – Nintendo Switch",
+        "publishedAt": "2026-12-15T23:19:03+00:00",
         "status": "unchecked"
       }
     ]
