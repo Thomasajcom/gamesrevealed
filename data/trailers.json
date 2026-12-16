@@ -1,5 +1,138 @@
 [
   {
+    "id": "Q8gGW1Z5DGQ",
+    "title": "The Game Awards 2026: NAKWON: The Last Stand Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T04:24:31+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Q8gGW1Z5DGQ",
+        "channelId": "the-game-awards",
+        "title": "The Game Awards 2026: NAKWON: The Last Stand Trailer",
+        "publishedAt": "2026-12-16T04:24:31+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "aePtiCFqA4g",
+    "title": "Version 7.3 \"The World She Loves\" Trailer | Genshin Impact",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T03:00:23+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "aePtiCFqA4g",
+        "channelId": "xbox",
+        "title": "Version 7.3 \"The World She Loves\" Trailer | Genshin Impact",
+        "publishedAt": "2026-12-16T03:00:23+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "aY7KM15vvrw",
+    "title": "Battlefield Rats - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T02:00:15+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "aY7KM15vvrw",
+        "channelId": "ign",
+        "title": "Battlefield Rats - Official Announcement Trailer",
+        "publishedAt": "2026-12-16T02:00:15+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "SII_4or5cRQ",
+    "title": "Exodus - Official 'Salt: Until the Tide Returns' Cinematic Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T00:00:00+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "SII_4or5cRQ",
+        "channelId": "ign",
+        "title": "Exodus - Official 'Salt: Until the Tide Returns' Cinematic Trailer",
+        "publishedAt": "2026-12-16T00:00:00+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "hg8QTEOByds",
+    "title": "Marvel Tokon: Fighting Souls - Official Doom, The Conqueror! Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T20:00:08+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "hg8QTEOByds",
+        "channelId": "ign",
+        "title": "Marvel Tokon: Fighting Souls - Official Doom, The Conqueror! Trailer",
+        "publishedAt": "2026-12-15T20:00:08+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "6RGx3V3msFk",
+    "title": "Monster Jam Mania - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T19:00:02+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6RGx3V3msFk",
+        "channelId": "ign",
+        "title": "Monster Jam Mania - Official Announcement Trailer",
+        "publishedAt": "2026-12-15T19:00:02+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "-mUq1b8jNNs",
+    "title": "Warhounds XBOX Release Date Announcement Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-15T17:00:33+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "-mUq1b8jNNs",
+        "channelId": "xbox",
+        "title": "Warhounds XBOX Release Date Announcement Trailer",
+        "publishedAt": "2026-12-15T17:00:33+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "UWzN4_ZZP_o",
     "title": "Cast n Chill - Release Date Trailer | PS5 Games",
     "type": "release-date",
