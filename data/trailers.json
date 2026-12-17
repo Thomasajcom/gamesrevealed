@@ -1,5 +1,140 @@
 [
   {
+    "id": "3lJkYE4K_B0",
+    "title": "The History of Mega Man - Official 'Celebrating 39 Years' Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T22:58:52+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "3lJkYE4K_B0",
+        "channelId": "ign",
+        "title": "The History of Mega Man - Official 'Celebrating 39 Years' Trailer",
+        "publishedAt": "2026-12-16T22:58:52+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "KVAwSrOLGg0",
+    "title": "Mega Man: Dual Override - Official Release Date Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T22:38:07+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "KVAwSrOLGg0",
+        "channelId": "ign",
+        "title": "Mega Man: Dual Override - Official Release Date Trailer",
+        "publishedAt": "2026-12-16T22:38:07+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ymuWnBRNisc",
+    "title": "Mega Man: Dual Override - New Robot Masters Lineup Trailer | PS5 & PS4 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T22:30:38+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ymuWnBRNisc",
+        "channelId": "playstation",
+        "title": "Mega Man: Dual Override - New Robot Masters Lineup Trailer | PS5 & PS4 Games",
+        "publishedAt": "2026-12-16T22:30:38+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "SKqYJreayKw",
+        "channelId": "xbox",
+        "title": "Mega Man: Dual Override - Pre-Order Trailer",
+        "publishedAt": "2026-12-16T23:00:02+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "AUZSv1OItPs",
+        "channelId": "capcom-usa",
+        "title": "Mega Man: Dual Override - 3rd Trailer - New Robot Masters Lineup",
+        "publishedAt": "2026-12-16T22:19:04+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "UiaJCXB-nB4",
+    "title": "Where Winds Meet - Official Jiangnan Expansion Gameplay Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T21:34:16+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "UiaJCXB-nB4",
+        "channelId": "ign",
+        "title": "Where Winds Meet - Official Jiangnan Expansion Gameplay Trailer",
+        "publishedAt": "2026-12-16T21:34:16+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "CMo1hO3fQ0E",
+    "title": "Fate/EXTRA Record - Official Archer: Battle System Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T21:30:27+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "CMo1hO3fQ0E",
+        "channelId": "ign",
+        "title": "Fate/EXTRA Record - Official Archer: Battle System Trailer",
+        "publishedAt": "2026-12-16T21:30:27+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "5fzgaUKKnbg",
+        "channelId": "ign",
+        "title": "Fate/EXTRA Record - Official Caster: Battle System Trailer",
+        "publishedAt": "2026-12-16T20:30:08+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ZVM9sA4rv64",
+    "title": "Wardens of Avalon - Official Commentated Gameplay Overview Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-16T19:00:27+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ZVM9sA4rv64",
+        "channelId": "ign",
+        "title": "Wardens of Avalon - Official Commentated Gameplay Overview Trailer",
+        "publishedAt": "2026-12-16T19:00:27+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "7iblWufbAPI",
     "title": "Armatus - Launch Trailer | PS5 Games",
     "type": "launch",
@@ -40,6 +175,13 @@
         "channelId": "gamespot",
         "title": "Squadron 42 | Official Release Date Reveal Trailer",
         "publishedAt": "2026-12-16T16:29:21+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "Dw74sprmsBg",
+        "channelId": "ign",
+        "title": "Squadron 42 - Official Release Date Trailer",
+        "publishedAt": "2026-12-16T18:03:32+00:00",
         "status": "unchecked"
       }
     ]
@@ -517,6 +659,13 @@
         "channelId": "playstation",
         "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition - Launch Trailer | PS5 Games",
         "publishedAt": "2026-12-15T14:00:11+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "frr6b9WaZoM",
+        "channelId": "nintendo-america",
+        "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition – Launch Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-16T18:00:18+00:00",
         "status": "unchecked"
       }
     ]
