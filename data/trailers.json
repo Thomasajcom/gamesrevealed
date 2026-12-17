@@ -1,5 +1,100 @@
 [
   {
+    "id": "BN4U4GeO_D8",
+    "title": "TANUKI: Pon’s Summer - Official Accolades Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T20:29:07+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "BN4U4GeO_D8",
+        "channelId": "ign",
+        "title": "TANUKI: Pon’s Summer - Official Accolades Trailer",
+        "publishedAt": "2026-12-17T20:29:07+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Rna-aIqOpd4",
+    "title": "Tiny Bookshop: Arts & Crafts Expansion – Launch Trailer – Nintendo Switch",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T20:00:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Rna-aIqOpd4",
+        "channelId": "nintendo-america",
+        "title": "Tiny Bookshop: Arts & Crafts Expansion – Launch Trailer – Nintendo Switch",
+        "publishedAt": "2026-12-17T20:00:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "nzznpEBaJPM",
+    "title": "Fireworks Mania - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T19:00:20+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "nzznpEBaJPM",
+        "channelId": "playstation",
+        "title": "Fireworks Mania - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-17T19:00:20+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "TwYE1MjHWH8",
+    "title": "1666: Amsterdam - Official Major Update Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T19:00:16+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "TwYE1MjHWH8",
+        "channelId": "ign",
+        "title": "1666: Amsterdam - Official Major Update Launch Trailer",
+        "publishedAt": "2026-12-17T19:00:16+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "VuxIh17rdsM",
+    "title": "Lords of the Fallen 2 - Official Aggression Unleashed: New Combat Gameplay Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T18:55:20+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "VuxIh17rdsM",
+        "channelId": "ign",
+        "title": "Lords of the Fallen 2 - Official Aggression Unleashed: New Combat Gameplay Trailer",
+        "publishedAt": "2026-12-17T18:55:20+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "ZQCi0ekM3Tc",
     "title": "Lords of the Fallen II - Aggression System Gameplay Trailer | PS5 Games",
     "type": "gameplay",
@@ -109,6 +204,13 @@
         "channelId": "playstation",
         "title": "Jumanji: Open World - Final Trailer | PlayStation",
         "publishedAt": "2026-12-17T17:00:38+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "ImioOCgnAo0",
+        "channelId": "ign",
+        "title": "Jumanji: Open World - Official Final Trailer (2026) Dwayne Johnson, Jack Black, Kevin Hart",
+        "publishedAt": "2026-12-17T20:00:10+00:00",
         "status": "unchecked"
       }
     ]
@@ -588,6 +690,13 @@
         "channelId": "ign",
         "title": "Fate/EXTRA Record - Official Caster: Battle System Trailer",
         "publishedAt": "2026-12-16T20:30:08+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "x43RVNt1Wo8",
+        "channelId": "ign",
+        "title": "Fate/EXTRA Record - Official Saber: Battle System Trailer",
+        "publishedAt": "2026-12-17T22:00:39+00:00",
         "status": "unchecked"
       }
     ]
