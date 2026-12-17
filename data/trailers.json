@@ -1,5 +1,50 @@
 [
   {
+    "id": "6eWMEP2zr9k",
+    "title": "Gungrave G.O.R.E: Blood Heat - Release Date Trailer | PS5 Games",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T07:00:15+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6eWMEP2zr9k",
+        "channelId": "playstation",
+        "title": "Gungrave G.O.R.E: Blood Heat - Release Date Trailer | PS5 Games",
+        "publishedAt": "2026-12-17T07:00:15+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "x3hS9E0AZq4",
+        "channelId": "xbox",
+        "title": "GUNGRAVE G.O.R.E: BLOOD HEAT - Release Date Trailer",
+        "publishedAt": "2026-12-17T07:00:24+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "RoC3_DzL5tM",
+    "title": "Victory Banner - Official Early Access Release Date Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T06:00:10+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "RoC3_DzL5tM",
+        "channelId": "ign",
+        "title": "Victory Banner - Official Early Access Release Date Trailer",
+        "publishedAt": "2026-12-17T06:00:10+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "Hb0a5YT_9_Y",
     "title": "Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer | PS5 Games",
     "type": "launch",
