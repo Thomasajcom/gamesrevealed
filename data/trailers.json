@@ -1,5 +1,119 @@
 [
   {
+    "id": "Hb0a5YT_9_Y",
+    "title": "Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T05:15:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Hb0a5YT_9_Y",
+        "channelId": "playstation",
+        "title": "Nioh 3 - Bloody Insurrection DLC Vol. 2 Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-17T05:15:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "DdH8SXn24B0",
+    "title": "HEADCUTTER - Official Gameplay Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T05:00:38+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "DdH8SXn24B0",
+        "channelId": "ign",
+        "title": "HEADCUTTER - Official Gameplay Trailer",
+        "publishedAt": "2026-12-17T05:00:38+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "6rIwGRkvCN4",
+    "title": "Cat Distribution System: Purrfect Match - Official Reveal Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T04:00:28+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6rIwGRkvCN4",
+        "channelId": "ign",
+        "title": "Cat Distribution System: Purrfect Match - Official Reveal Trailer",
+        "publishedAt": "2026-12-17T04:00:28+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "OVHTG1jUGJs",
+    "title": "RadCity - Official Gameplay Demo Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T03:00:32+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "OVHTG1jUGJs",
+        "channelId": "ign",
+        "title": "RadCity - Official Gameplay Demo Launch Trailer",
+        "publishedAt": "2026-12-17T03:00:32+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "yAuYwpGnNow",
+    "title": "Doom Breaker - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T02:00:35+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "yAuYwpGnNow",
+        "channelId": "ign",
+        "title": "Doom Breaker - Official Announcement Trailer",
+        "publishedAt": "2026-12-17T02:00:35+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "FxfhspoYpgw",
+    "title": "All Light is Gone - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T01:00:37+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "FxfhspoYpgw",
+        "channelId": "ign",
+        "title": "All Light is Gone - Official Announcement Trailer",
+        "publishedAt": "2026-12-17T01:00:37+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "3lJkYE4K_B0",
     "title": "The History of Mega Man - Official 'Celebrating 39 Years' Trailer",
     "type": "trailer",
