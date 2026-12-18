@@ -1,5 +1,164 @@
 [
   {
+    "id": "6dO-o_jPlM0",
+    "title": "Find The Needle - Official Early Access Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T01:00:29+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6dO-o_jPlM0",
+        "channelId": "ign",
+        "title": "Find The Needle - Official Early Access Trailer",
+        "publishedAt": "2026-12-18T01:00:29+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "gvpnmX__jEQ",
+    "title": "Tainted Grail A King Foretold Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T00:03:41+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "gvpnmX__jEQ",
+        "channelId": "xbox",
+        "title": "Tainted Grail A King Foretold Announcement Trailer",
+        "publishedAt": "2026-12-18T00:03:41+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "wT6HudEcSSI",
+    "title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T00:00:34+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "wT6HudEcSSI",
+        "channelId": "xbox",
+        "title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer",
+        "publishedAt": "2026-12-18T00:00:34+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "SrARb2IG7r8",
+        "channelId": "bandai-namco-america",
+        "title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer",
+        "publishedAt": "2026-12-17T23:22:30+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "RgVdTCcz6ME",
+    "title": "Ace Combat 8: Wing of Theve - Demo Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T00:00:30+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "RgVdTCcz6ME",
+        "channelId": "playstation",
+        "title": "Ace Combat 8: Wing of Theve - Demo Trailer | PS5 Games",
+        "publishedAt": "2026-12-18T00:00:30+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "VnQu0eK3ceI",
+    "title": "Queen's Domain - Official Accolades Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T00:00:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "VnQu0eK3ceI",
+        "channelId": "ign",
+        "title": "Queen's Domain - Official Accolades Trailer",
+        "publishedAt": "2026-12-18T00:00:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "cWqNsMmugoI",
+    "title": "Echoes of Aincrad | Genesis Maidens Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T23:00:36+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "cWqNsMmugoI",
+        "channelId": "bandai-namco-america",
+        "title": "Echoes of Aincrad | Genesis Maidens Launch Trailer",
+        "publishedAt": "2026-12-17T23:00:36+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "zfFWXYBVLn4",
+    "title": "Tangles - Official Trailer (2027) Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T23:00:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "zfFWXYBVLn4",
+        "channelId": "ign",
+        "title": "Tangles - Official Trailer (2027) Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston",
+        "publishedAt": "2026-12-17T23:00:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "El0GsthY448",
+    "title": "No Rest for the Wicked - Official Class System: Open Beta Launch Announcement",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-17T23:00:09+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "El0GsthY448",
+        "channelId": "ign",
+        "title": "No Rest for the Wicked - Official Class System: Open Beta Launch Announcement",
+        "publishedAt": "2026-12-17T23:00:09+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "BN4U4GeO_D8",
     "title": "TANUKI: Pon’s Summer - Official Accolades Trailer",
     "type": "trailer",
