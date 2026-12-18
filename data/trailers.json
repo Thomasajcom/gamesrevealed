@@ -1,5 +1,176 @@
 [
   {
+    "id": "y_B0hPFloM0",
+    "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T20:03:17+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "y_B0hPFloM0",
+        "channelId": "ign",
+        "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
+        "publishedAt": "2026-12-18T20:03:17+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "2nMrW5KEVQ0",
+    "title": "Palworld: Side by Side - Update Release Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T20:03:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "2nMrW5KEVQ0",
+        "channelId": "xbox",
+        "title": "Palworld: Side by Side - Update Release Trailer",
+        "publishedAt": "2026-12-18T20:03:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "WxgD4znGaKE",
+    "title": "Call of Duty: Modern Warfare 4 - Official Free Trial Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T19:30:11+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "WxgD4znGaKE",
+        "channelId": "ign",
+        "title": "Call of Duty: Modern Warfare 4 - Official Free Trial Trailer",
+        "publishedAt": "2026-12-18T19:30:11+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "TjC7lKsrzKM",
+    "title": "Heroes of Might and Magic 3 Remake - Official Tower Faction Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T18:30:06+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "TjC7lKsrzKM",
+        "channelId": "ign",
+        "title": "Heroes of Might and Magic 3 Remake - Official Tower Faction Trailer",
+        "publishedAt": "2026-12-18T18:30:06+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "nymvdOOK6QI",
+    "title": "Quasimorph - XBOX Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T17:17:03+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "nymvdOOK6QI",
+        "channelId": "xbox",
+        "title": "Quasimorph - XBOX Launch Trailer",
+        "publishedAt": "2026-12-18T17:17:03+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Q7ZZpHOTopQ",
+    "title": "Wuthering Waves Version 4.0 Official Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T17:04:43+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Q7ZZpHOTopQ",
+        "channelId": "xbox",
+        "title": "Wuthering Waves Version 4.0 Official Trailer",
+        "publishedAt": "2026-12-18T17:04:43+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "9R32SLUqUyM",
+    "title": "Injustice 3 – Pre-order Trailer – Nintendo Switch 2",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T17:00:26+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "9R32SLUqUyM",
+        "channelId": "nintendo-america",
+        "title": "Injustice 3 – Pre-order Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-18T17:00:26+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "4fDuq_-qD3M",
+    "title": "Heroes of Might and Magic III Remake - Tower Faction Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T17:00:23+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "4fDuq_-qD3M",
+        "channelId": "ubisoft",
+        "title": "Heroes of Might and Magic III Remake - Tower Faction Trailer",
+        "publishedAt": "2026-12-18T17:00:23+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "CiGCAaAxip8",
+    "title": "Raft: The Deep - Official Expansion Reveal Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T16:00:20+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "CiGCAaAxip8",
+        "channelId": "ign",
+        "title": "Raft: The Deep - Official Expansion Reveal Trailer",
+        "publishedAt": "2026-12-18T16:00:20+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "fC7UGDNqSS0",
     "title": "Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026",
     "type": "reveal",
