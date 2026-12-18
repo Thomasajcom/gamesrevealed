@@ -1,5 +1,24 @@
 [
   {
+    "id": "1vq8MpMoGoo",
+    "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T03:00:32+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "1vq8MpMoGoo",
+        "channelId": "playstation",
+        "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
+        "publishedAt": "2026-12-18T03:00:32+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "6dO-o_jPlM0",
     "title": "Find The Needle - Official Early Access Trailer",
     "type": "trailer",
@@ -116,6 +135,13 @@
         "channelId": "bandai-namco-america",
         "title": "Echoes of Aincrad | Genesis Maidens Launch Trailer",
         "publishedAt": "2026-12-17T23:00:36+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "eisPvunFG-g",
+        "channelId": "playstation",
+        "title": "Echoes of Aincrad - Genesis Maidens Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-18T05:00:39+00:00",
         "status": "unchecked"
       }
     ]
