@@ -1,5 +1,43 @@
 [
   {
+    "id": "fC7UGDNqSS0",
+    "title": "Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T15:06:44+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "fC7UGDNqSS0",
+        "channelId": "ign",
+        "title": "Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026",
+        "publishedAt": "2026-12-18T15:06:44+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "cXjWs5MMA5w",
+    "title": "Fate/Extra Record - Demo Announcement Trailer | PS5 & PS4 Games",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T15:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "cXjWs5MMA5w",
+        "channelId": "playstation",
+        "title": "Fate/Extra Record - Demo Announcement Trailer | PS5 & PS4 Games",
+        "publishedAt": "2026-12-18T15:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "1vq8MpMoGoo",
     "title": "Vindictus: Defying Fate - Open Beta Test Trailer | PS5 Games",
     "type": "trailer",
@@ -78,6 +116,13 @@
         "channelId": "bandai-namco-america",
         "title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer",
         "publishedAt": "2026-12-17T23:22:30+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "203mvjVovYg",
+        "channelId": "bandai-namco-america",
+        "title": "ACE COMBAT 8: WINGS OF THEVE | Testimonial Trailer",
+        "publishedAt": "2026-12-18T15:00:22+00:00",
         "status": "unchecked"
       }
     ]
