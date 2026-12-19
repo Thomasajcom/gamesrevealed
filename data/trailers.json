@@ -1,5 +1,100 @@
 [
   {
+    "id": "NZOVZOH_6g0",
+    "title": "Dead As Disco - Official Winter Lights Update Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-19T00:00:06+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "NZOVZOH_6g0",
+        "channelId": "ign",
+        "title": "Dead As Disco - Official Winter Lights Update Trailer",
+        "publishedAt": "2026-12-19T00:00:06+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "DSXsK8rLpRA",
+    "title": "Dimensionals - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T23:00:32+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "DSXsK8rLpRA",
+        "channelId": "playstation",
+        "title": "Dimensionals - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-18T23:00:32+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "sFRg29Oj6p0",
+    "title": "Light Up The Town – Launch Trailer | XBOX Series X|S",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T21:56:00+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "sFRg29Oj6p0",
+        "channelId": "xbox",
+        "title": "Light Up The Town – Launch Trailer | XBOX Series X|S",
+        "publishedAt": "2026-12-18T21:56:00+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "P-DGIYlKYhs",
+    "title": "Gang of Frogs - Official Public Playtest Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T21:30:21+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "P-DGIYlKYhs",
+        "channelId": "ign",
+        "title": "Gang of Frogs - Official Public Playtest Trailer",
+        "publishedAt": "2026-12-18T21:30:21+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "TBrAxmX8Z1E",
+    "title": "Control: Resonant - Official Photo Mode Showcase Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-18T20:30:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "TBrAxmX8Z1E",
+        "channelId": "ign",
+        "title": "Control: Resonant - Official Photo Mode Showcase Trailer",
+        "publishedAt": "2026-12-18T20:30:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "y_B0hPFloM0",
     "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
     "type": "trailer",
