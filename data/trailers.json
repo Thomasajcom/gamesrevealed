@@ -1,5 +1,24 @@
 [
   {
+    "id": "YuSQ1P_imwE",
+    "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-19T15:00:17+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "YuSQ1P_imwE",
+        "channelId": "playstation",
+        "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
+        "publishedAt": "2026-12-19T15:00:17+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "MDiWfsEztBk",
     "title": "Rocket League – Season 25 Gameplay Trailer – Nintendo Switch",
     "type": "gameplay",
