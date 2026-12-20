@@ -1,5 +1,43 @@
 [
   {
+    "id": "7hFJpLbZnl4",
+    "title": "Avatar Legends: The Fighting Game - Tagah Reveal Trailer | PS5 Games",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-20T00:30:23+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "7hFJpLbZnl4",
+        "channelId": "playstation",
+        "title": "Avatar Legends: The Fighting Game - Tagah Reveal Trailer | PS5 Games",
+        "publishedAt": "2026-12-20T00:30:23+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "2NNMAkVn5Xs",
+    "title": "Avatar Legends: The Fighting Game - Official Tagah Character Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-20T00:30:13+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "2NNMAkVn5Xs",
+        "channelId": "ign",
+        "title": "Avatar Legends: The Fighting Game - Official Tagah Character Trailer",
+        "publishedAt": "2026-12-20T00:30:13+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "YuSQ1P_imwE",
     "title": "cyubeVR - Update 60 Launch Trailer | PS VR2 Games",
     "type": "launch",
