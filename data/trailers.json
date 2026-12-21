@@ -1,5 +1,43 @@
 [
   {
+    "id": "xnBhEvK_gvQ",
+    "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T13:00:39+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "xnBhEvK_gvQ",
+        "channelId": "playstation",
+        "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
+        "publishedAt": "2026-12-21T13:00:39+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "VUR3L_6f-YA",
+    "title": "Cast n Chill - Launch Trailer | PS5 Games",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T08:00:21+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "VUR3L_6f-YA",
+        "channelId": "playstation",
+        "title": "Cast n Chill - Launch Trailer | PS5 Games",
+        "publishedAt": "2026-12-21T08:00:21+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "QPcCdK9FyCc",
     "title": "NTE - V1.6 \"Nitsa\" Character Trailer | PS5 Games",
     "type": "trailer",
