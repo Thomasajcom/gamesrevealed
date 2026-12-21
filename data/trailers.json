@@ -1,5 +1,138 @@
 [
   {
+    "id": "hwiIG7dgICw",
+    "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T22:00:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "hwiIG7dgICw",
+        "channelId": "ign",
+        "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
+        "publishedAt": "2026-12-21T22:00:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "YlEPVd2GIDo",
+    "title": "Fortnite - Official A Holiday Special ft. Kim Kardashian Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T21:00:05+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "YlEPVd2GIDo",
+        "channelId": "ign",
+        "title": "Fortnite - Official A Holiday Special ft. Kim Kardashian Trailer",
+        "publishedAt": "2026-12-21T21:00:05+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "1DIk-AHV9As",
+    "title": "Rainbow Six Siege x Doom: Official Teaser Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T20:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "1DIk-AHV9As",
+        "channelId": "ign",
+        "title": "Rainbow Six Siege x Doom: Official Teaser Trailer",
+        "publishedAt": "2026-12-21T20:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "FWCat-9bwQM",
+    "title": "Steel Bounty - Official Early Access Release Date Teaser Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T19:00:10+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "FWCat-9bwQM",
+        "channelId": "ign",
+        "title": "Steel Bounty - Official Early Access Release Date Teaser Trailer",
+        "publishedAt": "2026-12-21T19:00:10+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "ZGayuopOv6Q",
+    "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T18:39:06+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "ZGayuopOv6Q",
+        "channelId": "xbox",
+        "title": "Tagah Character Trailer | Avatar Legends: The Fighting Game",
+        "publishedAt": "2026-12-21T18:39:06+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "KE6pgnJ_i1Y",
+    "title": "The Exorcist: Martyrs - Official Trailer #2 (2027) Scarlett Johansson, Jacobi Jupe, Sasha Calle",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T18:10:16+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "KE6pgnJ_i1Y",
+        "channelId": "ign",
+        "title": "The Exorcist: Martyrs - Official Trailer #2 (2027) Scarlett Johansson, Jacobi Jupe, Sasha Calle",
+        "publishedAt": "2026-12-21T18:10:16+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "yQp2XzK9eyk",
+    "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T17:00:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "yQp2XzK9eyk",
+        "channelId": "nintendo-america",
+        "title": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-21T17:00:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "xnBhEvK_gvQ",
     "title": "CarX Drift Racing Online 2 - Release Date Announcement | PS5 Games",
     "type": "release-date",
@@ -90,6 +223,13 @@
         "channelId": "ign",
         "title": "Avatar Legends: The Fighting Game - Official Tagah Character Trailer",
         "publishedAt": "2026-12-20T00:30:13+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "o8kgLngdVaE",
+        "channelId": "ign",
+        "title": "Avatar Legends: The Fighting Game - Official Patch 5 Features Trailer",
+        "publishedAt": "2026-12-21T17:00:08+00:00",
         "status": "unchecked"
       }
     ]
