@@ -1,5 +1,81 @@
 [
   {
+    "id": "nyH5upWp5-c",
+    "title": "NARUTO CARD GAME - Official New Reveal Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-22T18:49:50+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "nyH5upWp5-c",
+        "channelId": "ign",
+        "title": "NARUTO CARD GAME - Official New Reveal Trailer",
+        "publishedAt": "2026-12-22T18:49:50+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "gLswxlE4pnY",
+    "title": "Pragmata - Official Cup Noodles Pack Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-22T16:30:15+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "gLswxlE4pnY",
+        "channelId": "ign",
+        "title": "Pragmata - Official Cup Noodles Pack Trailer",
+        "publishedAt": "2026-12-22T16:30:15+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "FnahrPO4Mnk",
+    "title": "The Legend of Zelda Movie - Official Trailer (2027)",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-22T14:19:47+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "FnahrPO4Mnk",
+        "channelId": "ign",
+        "title": "The Legend of Zelda Movie - Official Trailer (2027)",
+        "publishedAt": "2026-12-22T14:19:47+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "nij2SeF120M",
+    "title": "The Legend of Zelda – Official Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-22T14:07:52+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "nij2SeF120M",
+        "channelId": "nintendo-america",
+        "title": "The Legend of Zelda – Official Trailer",
+        "publishedAt": "2026-12-22T14:07:52+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "a8bAnBjiMRU",
     "title": "CODE VEIN II - Liv Voda Character Trailer",
     "type": "trailer",
