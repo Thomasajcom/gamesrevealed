@@ -1,5 +1,43 @@
 [
   {
+    "id": "a8bAnBjiMRU",
+    "title": "CODE VEIN II - Liv Voda Character Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T23:22:33+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "a8bAnBjiMRU",
+        "channelId": "bandai-namco-america",
+        "title": "CODE VEIN II - Liv Voda Character Trailer",
+        "publishedAt": "2026-12-21T23:22:33+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "rCrxsnYVApM",
+    "title": "Godzilla: Destroy All Monsters Melee Remastered - Official Accolade Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-21T23:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "rCrxsnYVApM",
+        "channelId": "ign",
+        "title": "Godzilla: Destroy All Monsters Melee Remastered - Official Accolade Trailer",
+        "publishedAt": "2026-12-21T23:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "hwiIG7dgICw",
     "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
     "type": "trailer",
