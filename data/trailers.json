@@ -1,5 +1,43 @@
 [
   {
+    "id": "8IfZGNkAARM",
+    "title": "Maiden Blood - Official Trailer (2027)",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-23T02:00:19+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "8IfZGNkAARM",
+        "channelId": "ign",
+        "title": "Maiden Blood - Official Trailer (2027)",
+        "publishedAt": "2026-12-23T02:00:19+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "DQkzaW_jhP0",
+    "title": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-23T01:00:01+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "DQkzaW_jhP0",
+        "channelId": "nintendo-america",
+        "title": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
+        "publishedAt": "2026-12-23T01:00:01+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "_pIeXLY1pTA",
     "title": "REANIMAL: Red Flags – Launch Trailer – Nintendo Switch 2",
     "type": "launch",
