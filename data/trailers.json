@@ -1,5 +1,43 @@
 [
   {
+    "id": "RW_E9K0k9NQ",
+    "title": "Fortnite x Lord of the Rings - Official Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-26T14:41:27+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "RW_E9K0k9NQ",
+        "channelId": "ign",
+        "title": "Fortnite x Lord of the Rings - Official Trailer",
+        "publishedAt": "2026-12-26T14:41:27+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "6tNOmtd6e0M",
+    "title": "Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027)",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-26T13:30:10+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6tNOmtd6e0M",
+        "channelId": "ign",
+        "title": "Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027)",
+        "publishedAt": "2026-12-26T13:30:10+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "-62GYyz8Jvk",
     "title": "ILL - Official Holiday 2026 Trailer",
     "type": "trailer",
