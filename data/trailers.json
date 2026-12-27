@@ -1,5 +1,24 @@
 [
   {
+    "id": "Lb7DaRTANsM",
+    "title": "Undead States of America - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T19:00:30+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Lb7DaRTANsM",
+        "channelId": "ign",
+        "title": "Undead States of America - Official Announcement Trailer",
+        "publishedAt": "2026-12-27T19:00:30+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "WwBNnw9VaeA",
     "title": "The Young People - Official Teaser Trailer (2027) Heather Graham, Johnny Knoxville, Nicole Kidman",
     "type": "trailer",
