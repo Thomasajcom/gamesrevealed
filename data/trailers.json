@@ -1,5 +1,62 @@
 [
   {
+    "id": "WwBNnw9VaeA",
+    "title": "The Young People - Official Teaser Trailer (2027) Heather Graham, Johnny Knoxville, Nicole Kidman",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T03:00:25+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "WwBNnw9VaeA",
+        "channelId": "ign",
+        "title": "The Young People - Official Teaser Trailer (2027) Heather Graham, Johnny Knoxville, Nicole Kidman",
+        "publishedAt": "2026-12-27T03:00:25+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "OyBBiAV-t_I",
+    "title": "Armatus - Official Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T02:00:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "OyBBiAV-t_I",
+        "channelId": "ign",
+        "title": "Armatus - Official Launch Trailer",
+        "publishedAt": "2026-12-27T02:00:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "kfEbeoaOJ3U",
+    "title": "Mirthwood - Official Seafarers DLC Release Date Announcement Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T01:00:35+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "kfEbeoaOJ3U",
+        "channelId": "ign",
+        "title": "Mirthwood - Official Seafarers DLC Release Date Announcement Trailer",
+        "publishedAt": "2026-12-27T01:00:35+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "9b6wK_OU_D4",
     "title": "Toxic Frontier - Official Demo Trailer",
     "type": "trailer",
