@@ -1,5 +1,62 @@
 [
   {
+    "id": "9b6wK_OU_D4",
+    "title": "Toxic Frontier - Official Demo Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T00:00:33+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "9b6wK_OU_D4",
+        "channelId": "ign",
+        "title": "Toxic Frontier - Official Demo Trailer",
+        "publishedAt": "2026-12-27T00:00:33+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "vEEavfVOvwA",
+    "title": "Muramasa: Revenant Blades - Official Kisuke Gameplay Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-26T23:00:40+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "vEEavfVOvwA",
+        "channelId": "ign",
+        "title": "Muramasa: Revenant Blades - Official Kisuke Gameplay Trailer",
+        "publishedAt": "2026-12-26T23:00:40+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "eoobna6dIGg",
+    "title": "Inkhaven - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-26T22:00:24+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "eoobna6dIGg",
+        "channelId": "ign",
+        "title": "Inkhaven - Official Announcement Trailer",
+        "publishedAt": "2026-12-26T22:00:24+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "RW_E9K0k9NQ",
     "title": "Fortnite x Lord of the Rings - Official Trailer",
     "type": "trailer",
