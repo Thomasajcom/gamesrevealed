@@ -1,5 +1,81 @@
 [
   {
+    "id": "6lzJr57W3Jg",
+    "title": "So Much Tea - Official Announcement Trailer",
+    "type": "reveal",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T23:00:35+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "6lzJr57W3Jg",
+        "channelId": "ign",
+        "title": "So Much Tea - Official Announcement Trailer",
+        "publishedAt": "2026-12-27T23:00:35+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "MRFIS8XK81c",
+    "title": "Sanitarium Enhanced - Official Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T22:00:37+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "MRFIS8XK81c",
+        "channelId": "ign",
+        "title": "Sanitarium Enhanced - Official Launch Trailer",
+        "publishedAt": "2026-12-27T22:00:37+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "KrOHGSX7yYo",
+    "title": "Oh Apollo! - Official Release Date Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T21:00:18+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "KrOHGSX7yYo",
+        "channelId": "ign",
+        "title": "Oh Apollo! - Official Release Date Trailer",
+        "publishedAt": "2026-12-27T21:00:18+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "hWp2zpKZycY",
+    "title": "Star Citizen - Official Alpha 5.0: New Horizons Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-27T20:00:14+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "hWp2zpKZycY",
+        "channelId": "ign",
+        "title": "Star Citizen - Official Alpha 5.0: New Horizons Trailer",
+        "publishedAt": "2026-12-27T20:00:14+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "Lb7DaRTANsM",
     "title": "Undead States of America - Official Announcement Trailer",
     "type": "reveal",
