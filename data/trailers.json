@@ -1,5 +1,100 @@
 [
   {
+    "id": "pixgMHbGWF8",
+    "title": "Company of Heroes - Definitive Edition -- Official Release Date Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T16:20:22+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "pixgMHbGWF8",
+        "channelId": "ign",
+        "title": "Company of Heroes - Definitive Edition -- Official Release Date Trailer",
+        "publishedAt": "2026-12-28T16:20:22+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "VL90v2EOvYY",
+    "title": "Oswald - Official Trailer (2027) Ravi Cabot-Conyers, Mykal-Michelle Harris, Ryder Allen",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T15:15:20+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "VL90v2EOvYY",
+        "channelId": "ign",
+        "title": "Oswald - Official Trailer (2027) Ravi Cabot-Conyers, Mykal-Michelle Harris, Ryder Allen",
+        "publishedAt": "2026-12-28T15:15:20+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Rl8Oqs2i9LI",
+    "title": "The Wanted Man - Official Trailer (2027) Hugh Laurie",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T02:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Rl8Oqs2i9LI",
+        "channelId": "ign",
+        "title": "The Wanted Man - Official Trailer (2027) Hugh Laurie",
+        "publishedAt": "2026-12-28T02:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Pmmdn6b4dQo",
+    "title": "The Third Parent - Official Trailer (2027) Rob Lowe, Roselyn Sanchez.",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T01:00:32+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Pmmdn6b4dQo",
+        "channelId": "ign",
+        "title": "The Third Parent - Official Trailer (2027) Rob Lowe, Roselyn Sanchez.",
+        "publishedAt": "2026-12-28T01:00:32+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "8yiC7e23_JQ",
+    "title": "Tsarevna: Age of Tales - Official Game World Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T00:00:12+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "8yiC7e23_JQ",
+        "channelId": "ign",
+        "title": "Tsarevna: Age of Tales - Official Game World Trailer",
+        "publishedAt": "2026-12-28T00:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "6lzJr57W3Jg",
     "title": "So Much Tea - Official Announcement Trailer",
     "type": "reveal",
