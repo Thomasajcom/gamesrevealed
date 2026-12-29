@@ -1,5 +1,62 @@
 [
   {
+    "id": "-p8N8R7oFwc",
+    "title": "Persona 4 Revival - Official Costume Guide Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T23:59:40+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "-p8N8R7oFwc",
+        "channelId": "ign",
+        "title": "Persona 4 Revival - Official Costume Guide Trailer",
+        "publishedAt": "2026-12-28T23:59:40+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "i5247luilN8",
+    "title": "Zero Hour - Official Console Launch Trailer",
+    "type": "launch",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T21:00:35+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "i5247luilN8",
+        "channelId": "ign",
+        "title": "Zero Hour - Official Console Launch Trailer",
+        "publishedAt": "2026-12-28T21:00:35+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "H93eSuA_gMo",
+    "title": "Waterfall Dreams - Official Playtest Update Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-28T19:30:00+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "H93eSuA_gMo",
+        "channelId": "ign",
+        "title": "Waterfall Dreams - Official Playtest Update Trailer",
+        "publishedAt": "2026-12-28T19:30:00+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "pixgMHbGWF8",
     "title": "Company of Heroes - Definitive Edition -- Official Release Date Trailer",
     "type": "release-date",
