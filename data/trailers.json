@@ -1,5 +1,69 @@
 [
   {
+    "id": "x56Y6Q2GnFI",
+    "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn A Trailer",
+    "type": "trailer",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-29T21:00:25+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "x56Y6Q2GnFI",
+        "channelId": "ign",
+        "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn A Trailer",
+        "publishedAt": "2026-12-29T21:00:25+00:00",
+        "status": "unchecked"
+      },
+      {
+        "youtubeId": "CG067qRwmf4",
+        "channelId": "ign",
+        "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn X Trailer",
+        "publishedAt": "2026-12-29T20:00:12+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Q9GKbzgcBRQ",
+    "title": "Strategos - Official 1.0 Release Date Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-29T18:17:09+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Q9GKbzgcBRQ",
+        "channelId": "ign",
+        "title": "Strategos - Official 1.0 Release Date Trailer",
+        "publishedAt": "2026-12-29T18:17:09+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
+    "id": "Q7tBCC9tW74",
+    "title": "CarX Rally - Official Early Access Release Date Trailer",
+    "type": "release-date",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-29T18:00:20+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "Q7tBCC9tW74",
+        "channelId": "ign",
+        "title": "CarX Rally - Official Early Access Release Date Trailer",
+        "publishedAt": "2026-12-29T18:00:20+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "um0l9MJTJ0Y",
     "title": "Jiaohun: Official Demo Launch Trailer",
     "type": "launch",
