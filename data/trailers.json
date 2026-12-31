@@ -1,5 +1,24 @@
 [
   {
+    "id": "JGIifoPENdI",
+    "title": "Welcome to Lightford - Official Gameplay Trailer",
+    "type": "gameplay",
+    "worldPremiere": false,
+    "publishedAt": "2026-12-31T14:08:27+00:00",
+    "gameId": null,
+    "eventId": null,
+    "needsReview": true,
+    "copies": [
+      {
+        "youtubeId": "JGIifoPENdI",
+        "channelId": "ign",
+        "title": "Welcome to Lightford - Official Gameplay Trailer",
+        "publishedAt": "2026-12-31T14:08:27+00:00",
+        "status": "unchecked"
+      }
+    ]
+  },
+  {
     "id": "S-oVn2pPKI8",
     "title": "Vindictus: Defying Fate - Official Noctia Character Story Trailer",
     "type": "trailer",
